@@ -108,6 +108,12 @@ Seulement après validation, et toujours depuis la dernière version :
 
 ## 7. La file TikTok
 
+> Depuis le 02/12/2026, Luca poste à la main depuis la page « À poster » de l'app Hemma. `serveur/service.py`
+> (conteneur `highkey-service` sur hemma, déployé par `sh serveur/deploy.sh`) donne à l'app la file des vidéos
+> en statut `hd`, le fichier en pleine qualité et note « posté » (statut `publiee`, par `etat.py`). Il envoie
+> un rappel dans l'app 10 min avant 12 h 30, 17 h 30, 20 h et 22 h 30 quand une vidéo attend, et range les
+> vidéos finies dans `corbeille/`. Ce qui suit décrit l'ancien envoi en brouillon par le bot, retiré le 30/10.
+
 `bot/modules/tiktok.js` envoie les vidéos dans les **brouillons** TikTok (API Content Posting, scope `video.upload`) :
 
 - TikTok accepte 5 brouillons en attente sur 24 h : au-delà, toute la file se met en pause et réessaie plus tard ;
