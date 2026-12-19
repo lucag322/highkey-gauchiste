@@ -1,0 +1,589 @@
+{
+ "id": "I3",
+ "lot": "lot9",
+ "figure": "Clémence Guetté",
+ "sources": {
+  "B": {
+   "fichier": "lot9/sources/I3-guette-bezons-logement.mp4",
+   "fps": 25,
+   "url": "https://www.youtube.com/watch?v=9Cgr6La_XaE&t=586",
+   "zone": [
+    0,
+    0,
+    1550,
+    860
+   ]
+  },
+  "A": {
+   "fichier": "lot9/sources/I3-guette-besancon-a.mp4",
+   "fps": 25,
+   "url": "https://www.youtube.com/watch?v=ThOfCsX2v5k&t=104",
+   "zone": [
+    0,
+    0,
+    1600,
+    1080
+   ]
+  },
+  "C": {
+   "fichier": "lot9/sources/I3-guette-besancon-b.mp4",
+   "fps": 25,
+   "url": "https://www.youtube.com/watch?v=ThOfCsX2v5k&t=1040",
+   "zone": [
+    0,
+    0,
+    1600,
+    1080
+   ]
+  }
+ },
+ "voix": {
+  "src": "B",
+  "in": 12.46,
+  "out": 21.78,
+  "a": 0.15,
+  "gain_db": "auto"
+ },
+ "mots": [
+  [
+   "IL",
+   12.48
+  ],
+  [
+   "Y",
+   12.58
+  ],
+  [
+   "A",
+   12.66
+  ],
+  [
+   "UN",
+   12.72
+  ],
+  [
+   "MILLION",
+   12.88
+  ],
+  [
+   "DE",
+   13.2
+  ],
+  [
+   "PERSONNES",
+   13.38
+  ],
+  [
+   "QUI",
+   13.7
+  ],
+  [
+   "N'ONT",
+   13.9
+  ],
+  [
+   "PAS",
+   14.08
+  ],
+  [
+   "DE",
+   14.26
+  ],
+  [
+   "LOGEMENT",
+   14.42
+  ],
+  [
+   "PAS",
+   14.96
+  ],
+  [
+   "DE",
+   15.08
+  ],
+  [
+   "TOIT",
+   15.24
+  ],
+  [
+   "SUR",
+   15.48
+  ],
+  [
+   "LEUR",
+   15.68
+  ],
+  [
+   "TÊTE",
+   15.84
+  ],
+  [
+   "TOUTES",
+   16.14
+  ],
+  [
+   "LES",
+   16.56
+  ],
+  [
+   "NUITS",
+   16.74
+  ],
+  [
+   "DANS",
+   16.96
+  ],
+  [
+   "NOTRE",
+   17.1
+  ],
+  [
+   "PAYS",
+   17.28
+  ],
+  [
+   "ALORS",
+   17.7
+  ],
+  [
+   "QU'IL",
+   17.9
+  ],
+  [
+   "Y",
+   18.12
+  ],
+  [
+   "A",
+   18.2
+  ],
+  [
+   "AU",
+   18.3
+  ],
+  [
+   "MOINS",
+   18.54
+  ],
+  [
+   "UN",
+   18.8
+  ],
+  [
+   "MILLION",
+   19.1
+  ],
+  [
+   "DE",
+   19.44
+  ],
+  [
+   "LOGEMENTS",
+   19.84
+  ],
+  [
+   "VACANTS",
+   20.22
+  ],
+  [
+   "QUI",
+   20.64
+  ],
+  [
+   "SONT",
+   20.8
+  ],
+  [
+   "DISPONIBLES",
+   21.0
+  ]
+ ],
+ "rouge": [
+  3,
+  4
+ ],
+ "son": {
+  "fichier": "lot9/sons/I3-jolagreen23-300000_complet.wav",
+  "url": "https://www.youtube.com/watch?v=lEgIzW1EMlM",
+  "titre": "Jolagreen23 – 300.000",
+  "debut": 16.8,
+  "drop": 9.8,
+  "montee": 6.0,
+  "frappes": [
+   0.336,
+   0.704,
+   1.152,
+   1.581,
+   1.981,
+   2.397,
+   2.773,
+   3.237,
+   3.643,
+   4.104,
+   4.499,
+   4.912,
+   5.309,
+   5.707,
+   6.104,
+   6.568,
+   6.901,
+   7.376,
+   7.787,
+   8.123,
+   8.544,
+   9.0,
+   9.357,
+   9.803,
+   10.213,
+   10.611,
+   11.035,
+   11.445,
+   11.856,
+   12.267,
+   12.68,
+   13.088,
+   13.499,
+   13.912,
+   14.323,
+   14.731,
+   15.147,
+   15.557,
+   15.968,
+   16.381,
+   16.787,
+   17.2,
+   17.653,
+   18.019,
+   18.432,
+   18.845,
+   19.251,
+   19.664
+  ]
+ },
+ "plans": [
+  {
+   "id": "V1",
+   "type": "plan",
+   "fin": 1.581,
+   "src": "B",
+   "t": "synchro",
+   "visage": [
+    930,
+    300
+   ],
+   "zoom": [
+    1.0,
+    1.03
+   ],
+   "textes": [
+    {
+     "mots": [
+      0,
+      3
+     ]
+    },
+    {
+     "mots": [
+      3,
+      5
+     ]
+    },
+    {
+     "mots": [
+      5,
+      7
+     ]
+    }
+   ],
+   "pourquoi": "synchro : IL Y A / UN MILLION / DE PERSONNES"
+  },
+  {
+   "id": "HUD1",
+   "type": "holo",
+   "fin": 4.104,
+   "scene": "maison",
+   "titre": "PAS DE LOGEMENT",
+   "titre_mot": 9,
+   "toit": "PAS DE TOIT",
+   "toit_mot": 12,
+   "chiffre": "1 000 000",
+   "legende": "PERSONNES",
+   "textes": [
+    {
+     "mots": [
+      7,
+      18
+     ]
+    }
+   ],
+   "pourquoi": "maison sans toit sur « pas de logement, pas de toit »"
+  },
+  {
+   "id": "V2",
+   "type": "plan",
+   "fin": 6.568,
+   "src": "B",
+   "t": "synchro",
+   "visage": [
+    930,
+    300
+   ],
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "textes": [
+    {
+     "mots": [
+      18,
+      21
+     ]
+    },
+    {
+     "mots": [
+      21,
+      24
+     ]
+    },
+    {
+     "mots": [
+      24,
+      28
+     ]
+    },
+    {
+     "mots": [
+      28,
+      30
+     ]
+    }
+   ],
+   "pourquoi": "synchro tête levée"
+  },
+  {
+   "id": "HUD2",
+   "type": "holo",
+   "fin": "drop",
+   "scene": "immeuble",
+   "titre": "LOGEMENTS VACANTS",
+   "titre_mot": 33,
+   "surtitre": "AU MOINS",
+   "chiffre": "1 000 000",
+   "chiffre_mot": 30,
+   "legende": "DISPONIBLES",
+   "legende_mot": 37,
+   "textes": [
+    {
+     "mots": [
+      30,
+      38
+     ]
+    }
+   ],
+   "pourquoi": "immeuble vide, montée"
+  },
+  {
+   "id": "D1",
+   "type": "plan",
+   "fin": 10.611,
+   "src": "C",
+   "t": 41.5,
+   "fixe": [
+    1000,
+    540
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "pourquoi": "DROP : salle comble vue du balcon"
+  },
+  {
+   "id": "D2",
+   "type": "plan",
+   "fin": 11.445,
+   "src": "C",
+   "t": 8.0,
+   "visage": [
+    600,
+    300
+   ],
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "zone": [
+    0,
+    0,
+    1600,
+    860
+   ],
+   "pourquoi": "gros plan au pupitre"
+  },
+  {
+   "id": "D3",
+   "type": "plan",
+   "fin": 12.267,
+   "src": "C",
+   "t": 58.4,
+   "fixe": [
+    1250,
+    540
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "etiquette": {
+    "titre": "BESANÇON",
+    "sous": "MEETING DU 23 FÉVRIER 2026",
+    "y": 0.14,
+    "point": [
+     430,
+     1100
+    ]
+   },
+   "pourquoi": "foule debout, drapeaux"
+  },
+  {
+   "id": "D4",
+   "type": "plan",
+   "fin": 13.088,
+   "src": "A",
+   "t": 3.0,
+   "visage": [
+    750,
+    200
+   ],
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "zone": [
+    0,
+    0,
+    1600,
+    680
+   ],
+   "pourquoi": "de côté au pupitre, geste"
+  },
+  {
+   "id": "HUD3",
+   "type": "holo",
+   "fin": 14.731,
+   "scene": "egalite",
+   "gauche": [
+    "PAS DE TOIT"
+   ],
+   "droite": [
+    "LOGEMENTS",
+    "VACANTS"
+   ],
+   "chiffre": "1 000 000",
+   "source": "CHIFFRES : C. GUETTÉ, MEETING DE BEZONS",
+   "pourquoi": "deux colonnes égales"
+  },
+  {
+   "id": "D5",
+   "type": "plan",
+   "fin": 15.557,
+   "src": "A",
+   "t": 49.5,
+   "fixe": [
+    900,
+    540
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "pourquoi": "salle comble"
+  },
+  {
+   "id": "D6",
+   "type": "plan",
+   "fin": 16.381,
+   "src": "C",
+   "t": 74.5,
+   "visage": [
+    850,
+    300
+   ],
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "zone": [
+    0,
+    0,
+    1600,
+    860
+   ],
+   "pourquoi": "gros plan"
+  },
+  {
+   "id": "D7",
+   "type": "plan",
+   "fin": 17.2,
+   "src": "C",
+   "t": 60.2,
+   "fixe": [
+    640,
+    540
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "pourquoi": "foule qui applaudit"
+  },
+  {
+   "id": "D8",
+   "type": "plan",
+   "fin": 18.019,
+   "src": "A",
+   "t": 24.6,
+   "visage": [
+    720,
+    220
+   ],
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "zone": [
+    0,
+    0,
+    1600,
+    680
+   ],
+   "pourquoi": "de côté, tête levée"
+  },
+  {
+   "id": "FIN",
+   "type": "plan",
+   "fin": 19.664,
+   "src": "C",
+   "t": 85.0,
+   "visage": [
+    960,
+    270
+   ],
+   "zoom": [
+    1.0,
+    1.03
+   ],
+   "zone": [
+    0,
+    0,
+    1600,
+    860
+   ],
+   "lignes": [
+    "CLÉMENCE GUETTÉ",
+    "LA FRANCE INSOUMISE"
+   ],
+   "pourquoi": "carton final"
+  }
+ ]
+}

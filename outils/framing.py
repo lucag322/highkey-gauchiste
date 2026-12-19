@@ -6,10 +6,10 @@ FF = "/opt/homebrew/bin/ffmpeg"; FACES = ROOT + "/_claude/outils/faces"
 SW, SH = 1920, 1080
 def detect(src, s, n, fps):
     """Boîtes de visages (px source) pour les images source s..s+n-1."""
-    d = "%s/%s_%d_%d" % (CACHE, os.path.splitext(src)[0], s, n)
+    d = "%s/%s_%d_%d" % (CACHE, os.path.splitext(os.path.basename(src))[0], s, n)   # src : nom dans ROOT/sources ou chemin absolu
     if not os.path.exists(d + "/faces.json"):
         os.makedirs(d, exist_ok=True)
-        subprocess.run([FF, "-v", "error", "-y", "-ss", "%.4f" % (s / fps), "-i", os.path.normpath(ROOT + "/sources/" + src), "-frames:v", str(n),
+        subprocess.run([FF, "-v", "error", "-y", "-ss", "%.4f" % (s / fps), "-i", os.path.normpath(os.path.join(ROOT, "sources", src)), "-frames:v", str(n),
                         "-vf", "scale=960:-2", "-fps_mode", "passthrough", "-start_number", "0", "-q:v", "3", d + "/f%04d.jpg"], check=True)
         subprocess.run([FACES, d], check=True, capture_output=True)
     js = json.load(open(d + "/faces.json"))

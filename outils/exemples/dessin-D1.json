@@ -1,0 +1,496 @@
+{
+ "id": "D1",
+ "lot": "lot12",
+ "figure": "Jean-Luc Mélenchon",
+ "note": "Style neuf « dessin au trait + scrapbook » (réf. spliinx, Attal). v2 : punchline de victoire (interview Brut 2026) « Ceux qui disent qu'on ne peut pas gagner au deuxième tour se fourrent le doigt dans l'œil jusqu'à l'épaule. », son Scuba (Djaksparo & Gambi).",
+ "sources": {
+  "CL": {
+   "fichier": "lot12/sources/D1-clermont-1680.mp4",
+   "fps": 60,
+   "url": "https://www.youtube.com/watch?v=VFwmKL5OL-Q",
+   "legende": "meeting de Clermont-Ferrand, 2026 (lot3/sources/A6-melenchon-clermont-1680.mp4)"
+  },
+  "CV": {
+   "fichier": "lot12/sources/D1-convention-01.mp4",
+   "fps": 60,
+   "url": "https://youtu.be/pxjsZK_fkO4",
+   "legende": "convention municipales (lot2/sources/C3-melenchon-convention-01.mp4)"
+  },
+  "TO": {
+   "fichier": "lot12/sources/D1-toulouse-3293.mp4",
+   "fps": 30,
+   "url": "https://www.youtube.com/watch?v=znUyK4s2pNs&t=3293",
+   "legende": "meeting place du Capitole, Toulouse, 3/4/2022 (lot4/sources/Z2-toulouse2022-3293.mp4)"
+  },
+  "EL": {
+   "fichier": "lot12/sources/D1-election7juillet-112s.mp4",
+   "fps": 25,
+   "url": "https://www.youtube.com/watch?v=M7X6oYg6iro",
+   "legende": "soirée électorale du 7 juillet 2024 (lot8/sources/R18, segment à partir de 112 s)"
+  },
+  "VA": {
+   "fichier": "lot12/sources/D1-valence-172s.mp4",
+   "fps": 30,
+   "url": "https://www.youtube.com/watch?v=VFwmKL5OL-Q",
+   "legende": "meeting de Valence, 2026 (lot1/sources/1-melenchon-valence-amfis.mp4, segment à partir de 172 s)"
+  },
+  "B": {
+   "fichier": "lot12/sources/D1-brut-2512.mp4",
+   "fps": 25,
+   "url": "https://www.dailymotion.com/video/xbrudym",
+   "legende": "interview Brut de Jean-Luc Mélenchon, extrait 2512-2530 s (lot9/sources/R22-melenchon-brut2026-2512.mp4), logo Brut éliminé par la découpe"
+  }
+ },
+ "voix": {
+  "src": "B",
+  "in": 10.0,
+  "out": 14.07,
+  "a": 0.0,
+  "gain_db": "auto"
+ },
+ "mots": [
+  [
+   "CEUX",
+   10.06
+  ],
+  [
+   "QUI",
+   10.24
+  ],
+  [
+   "DISENT",
+   10.32
+  ],
+  [
+   "QU'ON",
+   10.52
+  ],
+  [
+   "NE",
+   10.68
+  ],
+  [
+   "PEUT",
+   10.74
+  ],
+  [
+   "PAS",
+   10.84
+  ],
+  [
+   "GAGNER",
+   10.96
+  ],
+  [
+   "AU",
+   11.24
+  ],
+  [
+   "DEUXIÈME",
+   11.46
+  ],
+  [
+   "TOUR",
+   11.78
+  ],
+  [
+   "SE",
+   12.4
+  ],
+  [
+   "FOURRENT",
+   12.64
+  ],
+  [
+   "LE",
+   12.9
+  ],
+  [
+   "DOIGT",
+   12.96
+  ],
+  [
+   "DANS",
+   13.14
+  ],
+  [
+   "L'ŒIL",
+   13.28
+  ],
+  [
+   "JUSQU'À",
+   13.48
+  ],
+  [
+   "L'ÉPAULE.",
+   13.78
+  ]
+ ],
+ "son": {
+  "fichier": "lot12/sons/D1-scuba-cale.wav",
+  "titre": "Scuba",
+  "artiste": "Djaksparo feat. Gambi",
+  "url": "https://www.youtube.com/watch?v=_Q1CdOYhilk",
+  "debut": 54.191,
+  "drop": 4.2,
+  "frappes": [
+   4.2,
+   4.654,
+   5.107,
+   5.561,
+   6.014,
+   6.468,
+   6.921,
+   7.375,
+   7.828,
+   8.282,
+   8.735,
+   9.189,
+   9.642,
+   10.096,
+   10.549,
+   11.003,
+   11.456,
+   11.91,
+   12.363
+  ]
+ },
+ "plans": [
+  {
+   "id": "A",
+   "type": "dessin",
+   "src": "B",
+   "t": 10.0,
+   "t_dessin": 12.3,
+   "t_live": 11.7,
+   "t_live_tl": 1.7,
+   "fin": "drop",
+   "centre": [
+    540,
+    1045
+   ],
+   "echelle": 1.15,
+   "point": [
+    0.42,
+    0.8
+   ],
+   "trace_s": 1.5,
+   "textes": [
+    {
+     "mots": [
+      0,
+      8
+     ],
+     "lignes": [
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       4,
+       7
+      ],
+      [
+       7,
+       8
+      ]
+     ],
+     "rouge": [
+      7
+     ],
+     "taille": 108,
+     "y": 272
+    },
+    {
+     "mots": [
+      8,
+      11
+     ],
+     "lignes": [
+      [
+       8,
+       10
+      ],
+      [
+       10,
+       11
+      ]
+     ],
+     "rouge": [],
+     "taille": 108,
+     "y": 272
+    },
+    {
+     "mots": [
+      11,
+      19
+     ],
+     "lignes": [
+      [
+       11,
+       13
+      ],
+      [
+       13,
+       16
+      ],
+      [
+       16,
+       18
+      ],
+      [
+       18,
+       19
+      ]
+     ],
+     "rouge": [
+      18
+     ],
+     "taille": 108,
+     "y": 272
+    }
+   ],
+   "pourquoi": "figure tracée dès 0,0 s, voix audible dès 0 s, sous-titres serif ; la vidéo synchro (interview Brut) remplit le dessin dès 1,5 s"
+  },
+  {
+   "id": "B1",
+   "type": "scrap",
+   "fin": 6.468,
+   "flash": true,
+   "titre": {
+    "lignes": [
+     "ON",
+     "GAGNERA."
+    ],
+    "rouge": [
+     1
+    ],
+    "t": 0.0,
+    "taille": 150,
+    "y": 270
+   },
+   "photos": [
+    {
+     "src": "VA",
+     "t": 6.5,
+     "cadre": [
+      173,
+      0,
+      1013,
+      840
+     ],
+     "largeur": 720,
+     "centre": [
+      0.5,
+      0.525
+     ],
+     "angle": -2.5,
+     "entree": 0.0,
+     "forme": "carre",
+     "pousse": 0.04
+    },
+    {
+     "src": "EL",
+     "t": 1.2,
+     "cadre": [
+      800,
+      190,
+      1320,
+      710
+     ],
+     "largeur": 390,
+     "centre": [
+      0.36,
+      0.625
+     ],
+     "angle": 4,
+     "entree": 0.453,
+     "forme": "polaroid",
+     "coins": [
+      "bd"
+     ]
+    }
+   ],
+   "punch": [
+    0.453,
+    0.907,
+    1.36
+   ],
+   "notes": []
+  },
+  {
+   "id": "B2",
+   "type": "scrap",
+   "fin": 8.735,
+   "photos": [
+    {
+     "src": "CL",
+     "t": 14.8,
+     "cadre": [
+      560,
+      60,
+      1360,
+      860
+     ],
+     "largeur": 720,
+     "centre": [
+      0.5,
+      0.475
+     ],
+     "angle": 2.5,
+     "entree": 0.0,
+     "forme": "carre",
+     "cercle": [
+      0.52,
+      0.25,
+      0.2,
+      0.2
+     ],
+     "pousse": 0.04
+    },
+    {
+     "src": "CV",
+     "t": 1.0,
+     "cadre": [
+      380,
+      0,
+      1340,
+      960
+     ],
+     "largeur": 390,
+     "centre": [
+      0.68,
+      0.625
+     ],
+     "angle": -4,
+     "entree": 0.453,
+     "forme": "polaroid",
+     "coins": [
+      "hg"
+     ]
+    }
+   ],
+   "notes": [],
+   "punch": [
+    0.453,
+    0.907,
+    1.813
+   ],
+   "titre": {
+    "lignes": [
+     "CLERMONT-",
+     "FERRAND"
+    ],
+    "rouge": [],
+    "t": 0.0,
+    "taille": 120,
+    "y": 270
+   }
+  },
+  {
+   "id": "B3",
+   "type": "scrap",
+   "fin": 10.549,
+   "photos": [
+    {
+     "src": "TO",
+     "t": 4.95,
+     "cadre": [
+      700,
+      40,
+      1560,
+      900
+     ],
+     "largeur": 720,
+     "centre": [
+      0.5,
+      0.475
+     ],
+     "angle": -2,
+     "entree": 0.0,
+     "forme": "carre",
+     "pousse": 0.04
+    },
+    {
+     "src": "CV",
+     "t": 3.1,
+     "cadre": [
+      380,
+      0,
+      1340,
+      960
+     ],
+     "largeur": 390,
+     "centre": [
+      0.35,
+      0.625
+     ],
+     "angle": 5,
+     "entree": 0.453,
+     "forme": "polaroid",
+     "coins": [
+      "bd"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "txt": "place du Capitole",
+     "pos": [
+      0.62,
+      0.285
+     ],
+     "angle": -3,
+     "t": 0.7,
+     "taille": 50
+    }
+   ],
+   "punch": [
+    0.453,
+    1.36
+   ],
+   "titre": {
+    "lignes": [
+     "TOULOUSE"
+    ],
+    "rouge": [],
+    "t": 0.0,
+    "taille": 130,
+    "y": 270
+   }
+  },
+  {
+   "id": "C",
+   "type": "carton",
+   "libre": true,
+   "fin": 12.799,
+   "lignes": [
+    "JEAN-LUC MÉLENCHON",
+    "2027"
+   ],
+   "src": "CV",
+   "t": 0.5,
+   "point": [
+    0.45,
+    0.8
+   ],
+   "centre": [
+    600,
+    1290
+   ],
+   "echelle": 0.85,
+   "punch": [
+    0.453,
+    1.36
+   ],
+   "pourquoi": "carton final : nom + 2027, la figure collée en vidéo",
+   "y_millesime": 590,
+   "y_coin": 980,
+   "y": 272
+  }
+ ]
+}

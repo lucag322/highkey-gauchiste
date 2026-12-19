@@ -1,0 +1,398 @@
+{
+ "id": "G4-test",
+ "lot": "lot3",
+ "figure": "Danièle Obono",
+ "note": "Test du générateur glow.py : G4 (validé, lot 3) refait, mêmes plans et mêmes coupes.",
+ "sources": {
+  "LA": {
+   "fichier": "lot3/sources/G4-obono-lci-2026-09-24-a.mp4",
+   "fps": 30,
+   "url": "https://youtu.be/wn6qL6YseFY",
+   "zone": [
+    0,
+    0,
+    1560,
+    815
+   ]
+  },
+  "LB": {
+   "fichier": "lot3/sources/G4-obono-lci-2026-09-24-b.mp4",
+   "fps": 30,
+   "url": "https://youtu.be/wn6qL6YseFY",
+   "zone": [
+    0,
+    0,
+    1560,
+    815
+   ]
+  },
+  "BF": {
+   "fichier": "lot3/sources/G4-obono-bfmtv-2026-09-04.mp4",
+   "fps": 30,
+   "url": "https://youtu.be/XDCpNQsFZWc",
+   "zone": [
+    300,
+    0,
+    1920,
+    815
+   ]
+  }
+ },
+ "voix": {
+  "src": "LA",
+  "in": 140.06,
+  "out": 144.86,
+  "a": 0.18,
+  "gain_db": "auto"
+ },
+ "mots": [
+  [
+   "CE",
+   140.08
+  ],
+  [
+   "QUE",
+   140.18
+  ],
+  [
+   "LES",
+   140.28
+  ],
+  [
+   "GENS",
+   140.413
+  ],
+  [
+   "NE",
+   140.5
+  ],
+  [
+   "SUPPORTENT",
+   140.647
+  ],
+  [
+   "PAS",
+   141.08
+  ],
+  [
+   "C'EST",
+   141.4
+  ],
+  [
+   "DE",
+   141.68
+  ],
+  [
+   "VOIR",
+   141.78
+  ],
+  [
+   "AUTANT",
+   142.0
+  ],
+  [
+   "DE",
+   142.447
+  ],
+  [
+   "RICHESSES",
+   142.613
+  ],
+  [
+   "DANS",
+   143.06
+  ],
+  [
+   "UN",
+   143.424
+  ],
+  [
+   "PAYS",
+   143.624
+  ],
+  [
+   "OÙ",
+   143.8
+  ],
+  [
+   "IL",
+   143.957
+  ],
+  [
+   "Y",
+   144.091
+  ],
+  [
+   "A",
+   144.091
+  ],
+  [
+   "10",
+   144.14
+  ],
+  [
+   "MILLIONS",
+   144.291
+  ],
+  [
+   "DE",
+   144.46
+  ],
+  [
+   "PAUVRES",
+   144.591
+  ]
+ ],
+ "halo": "#9F80FF",
+ "bloom": "#FFCDEB",
+ "textes": [
+  {
+   "mots": [
+    0,
+    4
+   ]
+  },
+  {
+   "mots": [
+    4,
+    7
+   ]
+  },
+  {
+   "mots": [
+    7,
+    10
+   ]
+  },
+  {
+   "mots": [
+    10,
+    13
+   ]
+  },
+  {
+   "mots": [
+    13,
+    16
+   ]
+  },
+  {
+   "mots": [
+    16,
+    20
+   ]
+  },
+  {
+   "mots": [
+    20,
+    22
+   ]
+  },
+  {
+   "mots": [
+    22,
+    24
+   ]
+  }
+ ],
+ "son": {
+  "fichier": "lot3/sons/G4-pastel-ghost-dark-beach_complet.wav",
+  "url": "https://youtu.be/guDJvZp5Bqk",
+  "debut": 68.938,
+  "drop": 5.25,
+  "bpm": 129.9
+ },
+ "plans": [
+  {
+   "id": "A1",
+   "type": "plan",
+   "src": "LA",
+   "t": 144.98,
+   "visage": [
+    700,
+    380
+   ],
+   "vh": 860,
+   "reflet": 45,
+   "zoom": [
+    1.0,
+    1.0
+   ],
+   "fin": 2.944,
+   "pourquoi": "phrase : gros plan LCI pris +5,10 s (« C'est ça que les gens ne supportent pas », lèvres raccord)"
+  },
+  {
+   "id": "A2",
+   "type": "plan",
+   "src": "LA",
+   "t": "synchro",
+   "visage": [
+    700,
+    380
+   ],
+   "vh": 860,
+   "reflet": 45,
+   "zoom": [
+    1.0,
+    1.0
+   ],
+   "flash": 0.35,
+   "fin": "drop",
+   "pourquoi": "suite de la phrase en synchro exacte, flash doux sur la coupe (même caméra)"
+  },
+  {
+   "id": "B1",
+   "type": "plan",
+   "src": "BF",
+   "t": 43.2,
+   "visage": [
+    900,
+    330
+   ],
+   "vh": 815,
+   "zoom": [
+    1.0,
+    1.03
+   ],
+   "fin": 6.178,
+   "pourquoi": "drop : BFMTV veste jaune, main levée"
+  },
+  {
+   "id": "B2",
+   "type": "plan",
+   "src": "LA",
+   "t": 53.0,
+   "visage": [
+    600,
+    330
+   ],
+   "vh": 815,
+   "fin": 7.096,
+   "pourquoi": "gros plan LCI, regard intense"
+  },
+  {
+   "id": "B3",
+   "type": "plan",
+   "src": "LA",
+   "t": 76.0,
+   "visage": [
+    600,
+    330
+   ],
+   "vh": 815,
+   "ralenti": 50,
+   "fin": 8.021,
+   "pourquoi": "gros plan LCI (ralenti)"
+  },
+  {
+   "id": "B4",
+   "type": "plan",
+   "src": "LB",
+   "t": 68.5,
+   "visage": [
+    540,
+    330
+   ],
+   "vh": 815,
+   "fin": 8.943,
+   "pourquoi": "gros plan LCI, elle répond"
+  },
+  {
+   "id": "B5",
+   "type": "plan",
+   "src": "BF",
+   "t": 154.5,
+   "visage": [
+    900,
+    330
+   ],
+   "vh": 815,
+   "zoom": [
+    1.0,
+    1.03
+   ],
+   "fin": 9.868,
+   "pourquoi": "BFMTV gros plan, regard de côté"
+  },
+  {
+   "id": "B6",
+   "type": "plan",
+   "src": "LA",
+   "t": 49.0,
+   "visage": [
+    600,
+    330
+   ],
+   "vh": 815,
+   "fin": 10.791,
+   "pourquoi": "gros plan LCI, elle parle"
+  },
+  {
+   "id": "B7",
+   "type": "plan",
+   "src": "BF",
+   "t": 155.6,
+   "visage": [
+    900,
+    330
+   ],
+   "vh": 815,
+   "zoom": [
+    1.0,
+    1.03
+   ],
+   "ralenti": 50,
+   "fin": 11.713,
+   "pourquoi": "BFMTV gros plan (ralenti)"
+  },
+  {
+   "id": "B8",
+   "type": "plan",
+   "src": "BF",
+   "t": 158.7,
+   "visage": [
+    900,
+    330
+   ],
+   "vh": 815,
+   "zoom": [
+    1.0,
+    1.03
+   ],
+   "fin": 12.634,
+   "pourquoi": "BFMTV gros plan"
+  },
+  {
+   "id": "B9",
+   "type": "plan",
+   "src": "LA",
+   "t": 70.0,
+   "visage": [
+    600,
+    330
+   ],
+   "vh": 815,
+   "fin": 13.563,
+   "pourquoi": "gros plan LCI, main levée"
+  },
+  {
+   "id": "B10",
+   "type": "plan",
+   "src": "BF",
+   "t": 41.4,
+   "visage": [
+    900,
+    330
+   ],
+   "vh": 815,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "ralenti": 50,
+   "fin": 14.9,
+   "libre": true,
+   "pourquoi": "BFMTV gros plan (ralenti), fondu au noir"
+  }
+ ]
+}

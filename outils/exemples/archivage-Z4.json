@@ -1,0 +1,293 @@
+{
+ "id": "Z4-test",
+ "lot": "lot9",
+ "figure": "Jean-Luc Mélenchon",
+ "note": "Test du générateur archivage.py : Z4 (validé, lot 9) refait, mêmes plans et mêmes coupes.",
+ "sources": {
+  "li12": {
+   "fichier": "lot9/sources/Z4-melenchon-lille2012-afp.mp4",
+   "fps": 25,
+   "url": "https://www.youtube.com/watch?v=KQlAc5reaBI",
+   "legende": "AFP, meeting du Front de gauche, Lille, 27/3/2012"
+  },
+  "re05": {
+   "fichier": "lot9/sources/Z4-melenchon-referendum2005-ina.mp4",
+   "fps": 25,
+   "url": "https://www.youtube.com/watch?v=on7OKwkmRwU",
+   "legende": "INA (Soir 3), Mélenchon et le Non au référendum, janvier 2005"
+  },
+  "pg08": {
+   "fichier": "lot9/sources/Z4-melenchon-partidegauche2008-ina.mp4",
+   "fps": 25,
+   "url": "https://www.youtube.com/watch?v=wTwPguDo9ig",
+   "legende": "INA (12/13), meeting de lancement du Parti de gauche, 29/11/2008"
+  },
+  "to12": {
+   "fichier": "lot9/sources/Z4-melenchon-toulouse2012-afp.mp4",
+   "fps": 25,
+   "url": "https://www.youtube.com/watch?v=Q8QSs76JIMU",
+   "legende": "AFP, meeting place du Capitole, Toulouse, 5/4/2012"
+  },
+  "ho22": {
+   "fichier": "lot9/sources/Z4-melenchon-holo2022-6244.mp4",
+   "fps": 30,
+   "url": "https://www.youtube.com/watch?v=H5ABEnpqccQ",
+   "legende": "chaîne JEAN-LUC MÉLENCHON, multi-meeting en hologrammes, 5/4/2022"
+  },
+  "ly26": {
+   "fichier": "lot9/sources/Z4-melenchon-lyon2026-8372.mp4",
+   "fps": 30,
+   "url": "https://www.youtube.com/watch?v=oiTzU8-XyLE",
+   "legende": "chaîne JEAN-LUC MÉLENCHON, meeting de Lyon, 26/2/2026"
+  },
+  "li17": {
+   "fichier": "lot9/sources/Z4-melenchon-lille2017-7600.mp4",
+   "fps": 25,
+   "url": "https://www.youtube.com/watch?v=ifEhkqG3Vzw",
+   "legende": "chaîne JEAN-LUC MÉLENCHON, meeting de Lille, 12/4/2017"
+  }
+ },
+ "voix": {
+  "src": "li12",
+  "in": 14.36,
+  "out": 20.14,
+  "a": 0.0,
+  "gain_db": "auto"
+ },
+ "mots": [
+  [
+   "Nous",
+   14.42
+  ],
+  [
+   "constituons",
+   14.7
+  ],
+  [
+   "un",
+   15.4
+  ],
+  [
+   "grand",
+   15.6
+  ],
+  [
+   "peuple",
+   15.9
+  ],
+  [
+   "uni,",
+   16.43
+  ],
+  [
+   "fraternel,",
+   17.5
+  ],
+  [
+   "solidaire",
+   18.9
+  ]
+ ],
+ "textes": [
+  {
+   "mots": [
+    0,
+    5
+   ],
+   "lignes": [
+    2,
+    3
+   ]
+  },
+  {
+   "mots": [
+    5,
+    8
+   ],
+   "lignes": [
+    2,
+    1
+   ]
+  }
+ ],
+ "son": {
+  "fichier": "lot9/sons/Z4-guy2bezbar-jepenseatoi_complet.wav",
+  "url": "https://www.youtube.com/watch?v=_yHNys271T8",
+  "debut": 98.008,
+  "drop": 6.007,
+  "frappes": [
+   6.007,
+   7.152,
+   8.327,
+   9.452,
+   10.402,
+   12.127,
+   13.852,
+   15.387
+  ]
+ },
+ "plans": [
+  {
+   "id": "P0",
+   "type": "plan",
+   "src": "li12",
+   "t": "synchro",
+   "vh": 640,
+   "zone": [
+    0,
+    0,
+    1920,
+    650
+   ],
+   "fin": "drop",
+   "pourquoi": "Lille 27/3/2012 : au pupitre, plan synchro",
+   "pousse_de": 0.04,
+   "visage": [
+    540,
+    220
+   ]
+  },
+  {
+   "id": "B1",
+   "type": "plan",
+   "src": "re05",
+   "t": 28.15,
+   "vh": 920,
+   "zone": [
+    300,
+    30,
+    1620,
+    950
+   ],
+   "fin": 7.152,
+   "pourquoi": "2005 : éclate de rire en serrant une main au Sénat",
+   "visage": [
+    1105,
+    250
+   ]
+  },
+  {
+   "id": "B2",
+   "type": "plan",
+   "src": "pg08",
+   "t": 14.25,
+   "vh": 830,
+   "zone": [
+    300,
+    0,
+    1620,
+    830
+   ],
+   "fin": 8.327,
+   "pourquoi": "2008 : entre dans la salle du meeting du Parti de gauche",
+   "visage": [
+    900,
+    420
+   ]
+  },
+  {
+   "id": "B3",
+   "type": "plan",
+   "src": "to12",
+   "t": 1.85,
+   "vh": 600,
+   "zone": [
+    0,
+    0,
+    1920,
+    600
+   ],
+   "fin": 9.452,
+   "pourquoi": "2012 : la place du Capitole noire de monde",
+   "fixe": [
+    960,
+    300
+   ]
+  },
+  {
+   "id": "B4",
+   "type": "plan",
+   "src": "to12",
+   "t": 59.5,
+   "vh": 900,
+   "zone": [
+    0,
+    0,
+    1920,
+    900
+   ],
+   "fin": 10.402,
+   "pourquoi": "2012 : bras levés en V sur la scène",
+   "fixe": [
+    1050,
+    450
+   ]
+  },
+  {
+   "id": "B5",
+   "type": "plan",
+   "src": "li17",
+   "t": 2.2,
+   "vh": 880,
+   "zone": [
+    0,
+    0,
+    1460,
+    880
+   ],
+   "fin": 12.127,
+   "pourquoi": "2017 : au pupitre devant la salle comble",
+   "visage": [
+    870,
+    300
+   ]
+  },
+  {
+   "id": "B6",
+   "type": "plan",
+   "src": "ho22",
+   "t": 6.6,
+   "vh": 1080,
+   "zone": [
+    0,
+    0,
+    1700,
+    1080
+   ],
+   "fin": 13.852,
+   "pourquoi": "2022 : multi-meeting en hologrammes, sourire",
+   "visage": [
+    1000,
+    250
+   ]
+  },
+  {
+   "id": "B7",
+   "type": "plan",
+   "src": "ly26",
+   "t": 28.3,
+   "vh": 860,
+   "zone": [
+    200,
+    0,
+    1920,
+    870
+   ],
+   "fin": 16.7,
+   "pourquoi": "2026 : Lyon, bras grands ouverts ; carton JEAN-LUC MÉLENCHON 2027",
+   "libre": true,
+   "lignes": [
+    "JEAN-LUC MÉLENCHON",
+    "2027"
+   ],
+   "lignes_t": [
+    13.867,
+    15.387
+   ],
+   "visage": [
+    900,
+    330
+   ]
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "id": "A10-test",
+ "lot": "lot5",
+ "figure": "Mathilde Panot",
+ "note": "Test du générateur aura.py : A10 (validé, lot 5) refait sans écran « aura » (règle du 30/10), drop avancé de 1,13 s, mêmes plans et mêmes coupes.",
+ "sources": {
+  "RA": {"fichier": "lot2/sources/A1-panot-rochefort-a.mp4", "fps": 30, "url": "https://www.youtube.com/watch?v=4l2dx1n-UFo", "zone": [0, 0, 1560, 800]},
+  "RB": {"fichier": "lot2/sources/A1-panot-rochefort-b.mp4", "fps": 30, "url": "https://www.youtube.com/watch?v=4l2dx1n-UFo", "zone": [0, 0, 1560, 800]},
+  "QAG": {"fichier": "lot2/sources/A1-panot-lcp-qag-2025-12.mp4", "fps": 25, "url": "https://www.youtube.com/watch?v=mqeo_ILV2_w", "zone": [300, 0, 1920, 1080]}
+ },
+ "voix": {"src": "RA", "in": 31.90, "out": 33.62, "a": 0.0, "gain_db": "auto"},
+ "mots": [["ILS", 31.99], ["NE", 32.10], ["VIENDRONT", 32.24], ["PAS", 32.81], ["À", 32.93], ["BOUT", 33.09], ["DE", 33.23], ["NOUS", 33.32]],
+ "rouge": [7],
+ "son": {"fichier": "lot5/sons/A10-travisscott-fein_complet.wav", "url": "https://www.youtube.com/watch?v=B9synWjqBn8", "debut": 27.824, "drop": 1.991, "bpm": 147.7},
+ "plans": [
+  {"id": "long", "type": "plan", "src": "RA", "t": "synchro", "visage": [1000, 230], "vh": 780, "zoom": [1.0, 1.04], "fin": "drop",
+   "textes": [{"mots": [0, 2], "y": 1170, "h": 124}, {"mots": [2, 3]}, {"mots": [3, 6], "y": 1170, "h": 124, "nouvelle": true}, {"mots": [6, 8]}],
+   "pourquoi": "meeting de Rochefort : « Ils ne viendront pas à bout de nous. » (son synchrone)"},
+  {"id": "doigt", "type": "plan", "src": "RA", "t": 0.0, "visage": [1000, 200], "vh": 780, "dx": -0.16, "ralenti": 60, "fin": 3.212,
+   "pourquoi": "index levé vers le ciel, ralenti sur le drop"},
+  {"id": "pointe", "type": "plan", "src": "QAG", "t": 34.0, "visage": [720, 220], "vh": 760, "dx": 0.16, "effet": "whip", "fin": 4.011,
+   "pourquoi": "hémicycle, QAG 04/12/2025 : pointe le banc du gouvernement"},
+  {"id": "salle", "type": "plan", "src": "RA", "t": 29.2, "fixe": [640, 560], "zone": [0, 0, 1560, 1080], "vh": 1040, "fin": 5.233,
+   "pourquoi": "salle comble vue du fond, drapeaux"},
+  {"id": "rire", "type": "plan", "src": "RB", "t": 15.45, "visage": [880, 190], "vh": 780, "effet": "whip", "fin": 6.455,
+   "pourquoi": "éclat de rire, mains qui dessinent"},
+  {"id": "index", "type": "plan", "src": "RB", "t": 103.85, "visage": [900, 190], "vh": 780, "dx": -0.16, "effet": "whip", "fin": 7.255,
+   "pourquoi": "index levé, voix forte"},
+  {"id": "salut", "type": "plan", "src": "RB", "t": 44.2, "visage": [860, 200], "vh": 780, "dx": 0.16, "effet": "whip", "fin": 8.477,
+   "pourquoi": "main levée vers la salle"},
+  {"id": "hemi", "type": "plan", "src": "QAG", "t": 5.8, "visage": [850, 170], "vh": 1080, "dx": -0.16, "effet": "whip", "fin": 9.699,
+   "pourquoi": "hémicycle, QAG 04/12/2025 : index levé"},
+  {"id": "fin", "type": "plan", "src": "RB", "t": 85.6, "visage": [850, 170], "vh": 780, "dx": -0.16, "ralenti": 40, "fin": 13.84, "libre": true,
+   "pourquoi": "contre-plongée, index levé, ralenti de fin et fondu au noir"}
+ ]
+}

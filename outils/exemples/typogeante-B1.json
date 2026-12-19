@@ -1,0 +1,574 @@
+{
+ "id": "B1-test",
+ "lot": "lot12",
+ "figure": "Jean-Philippe Tanguy et Matthias Renault (RN)",
+ "note": "Typo géante + silhouettes rouges (réf @ferlo.__). Fait : 88 députés RN ont voté contre l’amendement n°2359 (taxe Zucman, impôt plancher 2 % au-dessus de 100 M€), scrutin public n°3300, AN, 31/10/2025, 0 pour / 0 abstention (https://www.assemblee-nationale.fr/dyn/17/scrutins/3300). Voix : Jean-Philippe Tanguy, 2e séance du 31/10/2025, vidéo AN, 2:15:36.",
+ "sources": {
+  "TG": {
+   "fichier": "lot12/sources/B1-tanguy-an-31oct2025.mp4",
+   "fps": 30,
+   "url": "https://www.youtube.com/watch?v=rII6t1U5jwA&t=8136s",
+   "zone": [
+    741,
+    132,
+    1920,
+    922
+   ]
+  },
+  "RN": {
+   "fichier": "lot12/sources/B1-renault-an-31oct2025.mp4",
+   "fps": 30,
+   "url": "https://www.youtube.com/watch?v=rII6t1U5jwA&t=2062s",
+   "zone": [
+    741,
+    132,
+    1920,
+    922
+   ]
+  }
+ },
+ "voix": {
+  "src": "TG",
+  "in": 51.24,
+  "out": 56.74,
+  "a": 0.0,
+  "gain_db": "auto"
+ },
+ "mots": [
+  [
+   "FAIRE",
+   51.24
+  ],
+  [
+   "CROIRE",
+   51.34
+  ],
+  [
+   "QU’IL",
+   51.62
+  ],
+  [
+   "Y",
+   51.84
+  ],
+  [
+   "A",
+   51.94
+  ],
+  [
+   "15",
+   52.02
+  ],
+  [
+   "MILLIARDS",
+   52.62
+  ],
+  [
+   "DE",
+   52.9
+  ],
+  [
+   "POULES",
+   53.08
+  ],
+  [
+   "AUX",
+   53.26
+  ],
+  [
+   "ŒUFS",
+   53.4
+  ],
+  [
+   "D’OR",
+   53.56
+  ],
+  [
+   "DANS",
+   53.68
+  ],
+  [
+   "LES",
+   54.28
+  ],
+  [
+   "PLACARDS",
+   54.62
+  ],
+  [
+   "DE",
+   54.94
+  ],
+  [
+   "BERCY,",
+   55.02
+  ],
+  [
+   "C’EST",
+   55.42
+  ],
+  [
+   "UNE",
+   55.62
+  ],
+  [
+   "ABSURDITÉ.",
+   55.8
+  ]
+ ],
+ "credit": {
+  "lignes": [
+   "JEAN-PHILIPPE TANGUY, DÉPUTÉ RN",
+   "ASSEMBLÉE NATIONALE · 31/10/2025"
+  ],
+  "y": 1340,
+  "w": 640,
+  "h": 44
+ },
+ "son": {
+  "fichier": "lot12/sons/B1-klubnika-generalrelease_complet.wav",
+  "url": "https://www.youtube.com/watch?v=P7b6NOfJtPY&t=129s",
+  "debut": 7.314,
+  "drop": 5.6,
+  "bpm": 72.5,
+  "frappes": [
+   0.6344,
+   1.0482,
+   1.462,
+   1.8758,
+   2.2896,
+   2.7034,
+   3.1172,
+   3.531,
+   3.9448,
+   4.3586,
+   4.7724,
+   5.1862,
+   5.6,
+   6.0138,
+   6.4276,
+   6.8414,
+   7.2552,
+   7.669,
+   8.0828,
+   8.4966,
+   8.9104,
+   9.3242,
+   9.738,
+   10.1518,
+   10.5656,
+   10.9794,
+   11.3932,
+   11.807,
+   12.2208,
+   12.6346,
+   13.0484,
+   13.4622,
+   13.876,
+   14.2898,
+   14.7036,
+   15.1174,
+   15.5312,
+   15.945,
+   16.3588,
+   16.7726,
+   17.1864,
+   17.6002,
+   18.014,
+   18.4278,
+   18.8416,
+   19.2554,
+   19.6692,
+   20.083,
+   20.4968,
+   20.9106,
+   21.3244,
+   21.7382
+  ]
+ },
+ "plans": [
+  {
+   "id": "P1",
+   "type": "mots",
+   "fin_mot": 5,
+   "pourquoi": "FAIRE CROIRE QU’IL Y A : mots posés quand Tanguy les dit",
+   "blocs": [
+    {
+     "police": "impact",
+     "couleur": "blanc",
+     "mots": [
+      0,
+      2
+     ],
+     "lignes": [
+      1,
+      1
+     ],
+     "y": 640,
+     "w": 710,
+     "h": 270,
+     "angle": -4
+    },
+    {
+     "police": "impact",
+     "couleur": "blanc",
+     "mots": [
+      2,
+      5
+     ],
+     "lignes": [
+      3
+     ],
+     "y": 1040,
+     "w": 710,
+     "h": 150,
+     "angle": -4
+    }
+   ]
+  },
+  {
+   "id": "P2",
+   "type": "mots",
+   "fin_mot": 7,
+   "pourquoi": "15 MILLIARDS",
+   "blocs": [
+    {
+     "police": "didone",
+     "couleur": "rouge",
+     "mots": [
+      5,
+      6
+     ],
+     "y": 520,
+     "w": 640,
+     "h": 560,
+     "etire": 1.7
+    },
+    {
+     "police": "didone",
+     "couleur": "blanc",
+     "mots": [
+      6,
+      7
+     ],
+     "y": 1010,
+     "w": 1050,
+     "h": 330,
+     "etire": 2.4,
+     "geant": true
+    }
+   ]
+  },
+  {
+   "id": "P3",
+   "type": "mots",
+   "fin_mot": 12,
+   "pourquoi": "DE POULES AUX ŒUFS D’OR",
+   "blocs": [
+    {
+     "police": "impact",
+     "couleur": "blanc",
+     "mots": [
+      7,
+      12
+     ],
+     "lignes": [
+      2,
+      2,
+      1
+     ],
+     "y": 720,
+     "w": 680,
+     "h": 190,
+     "angle": 2
+    }
+   ]
+  },
+  {
+   "id": "P4",
+   "type": "mots",
+   "fin_mot": 15,
+   "pourquoi": "DANS LES PLACARDS",
+   "blocs": [
+    {
+     "police": "impact",
+     "couleur": "blanc",
+     "mots": [
+      12,
+      14
+     ],
+     "lignes": [
+      2
+     ],
+     "y": 420,
+     "w": 710,
+     "h": 200,
+     "angle": -3
+    },
+    {
+     "police": "didone",
+     "couleur": "blanc",
+     "mots": [
+      14,
+      15
+     ],
+     "y": 830,
+     "w": 1050,
+     "h": 420,
+     "etire": 2.6,
+     "geant": true
+    }
+   ]
+  },
+  {
+   "id": "P5",
+   "type": "mots",
+   "fin_mot": 17,
+   "pourquoi": "DE BERCY",
+   "blocs": [
+    {
+     "police": "impact",
+     "couleur": "blanc",
+     "mots": [
+      15,
+      16
+     ],
+     "lignes": [
+      1
+     ],
+     "y": 400,
+     "w": 420,
+     "h": 220,
+     "angle": 3
+    },
+    {
+     "police": "didone",
+     "couleur": "rouge",
+     "mots": [
+      16,
+      17
+     ],
+     "y": 820,
+     "w": 1000,
+     "h": 520,
+     "etire": 2.6,
+     "geant": true
+    }
+   ]
+  },
+  {
+   "id": "P6",
+   "type": "mots",
+   "fin": "drop",
+   "pourquoi": "C’EST UNE ABSURDITÉ : mot géant rogné, tenu jusqu’au drop",
+   "blocs": [
+    {
+     "police": "impact",
+     "couleur": "blanc",
+     "mots": [
+      17,
+      19
+     ],
+     "lignes": [
+      2
+     ],
+     "y": 390,
+     "w": 700,
+     "h": 130,
+     "geant": true
+    },
+    {
+     "police": "didone",
+     "couleur": "rouge",
+     "mots": [
+      19,
+      20
+     ],
+     "y": 800,
+     "w": 1100,
+     "h": 560,
+     "etire": 2.6,
+     "geant": true
+    }
+   ],
+   "pousse_texte": 1.0
+  },
+  {
+   "id": "S1",
+   "type": "mots",
+   "fin": 6.428,
+   "pourquoi": "idée 1 : 88",
+   "blocs": [
+    {
+     "police": "didone",
+     "couleur": "rouge",
+     "lignes": [
+      "88"
+     ],
+     "y": 700,
+     "w": 980,
+     "h": 720,
+     "etire": 1.3,
+     "geant": true,
+     "t": 0.0
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "type": "silhouette",
+   "fin": 8.083,
+   "pourquoi": "idée 2 : DÉPUTÉS RN, l'unique apparition des silhouettes (Tanguy et Renault), poussée lente",
+   "figures": [
+    {
+     "src": "RN",
+     "t": 18.0,
+     "pt": [
+      0.445,
+      0.63
+     ],
+     "echelle": 1.4,
+     "dx": -240
+    },
+    {
+     "src": "TG",
+     "t": 40.0,
+     "pt": [
+      0.44,
+      0.62
+     ],
+     "echelle": 1.4,
+     "dx": 250
+    }
+   ],
+   "blocs": [
+    {
+     "police": "impact",
+     "couleur": "blanc",
+     "lignes": [
+      "DÉPUTÉS"
+     ],
+     "y": 330,
+     "w": 710,
+     "h": 160,
+     "t": 0.0
+    },
+    {
+     "police": "didone",
+     "couleur": "blanc",
+     "lignes": [
+      "RN"
+     ],
+     "y": 570,
+     "w": 560,
+     "h": 300,
+     "etire": 2.4,
+     "t": 0.45
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "type": "mots",
+   "fin": 10.566,
+   "pourquoi": "idée 3 : ONT VOTÉ CONTRE, 0 POUR",
+   "blocs": [
+    {
+     "police": "impact",
+     "couleur": "blanc",
+     "lignes": [
+      "ONT VOTÉ"
+     ],
+     "y": 360,
+     "w": 710,
+     "h": 200,
+     "t": 0.0
+    },
+    {
+     "police": "didone",
+     "couleur": "rouge",
+     "lignes": [
+      "CONTRE"
+     ],
+     "y": 680,
+     "w": 1030,
+     "h": 420,
+     "etire": 2.2,
+     "geant": true,
+     "t": 0.8276
+    },
+    {
+     "police": "impact",
+     "couleur": "blanc",
+     "lignes": [
+      "0 POUR"
+     ],
+     "y": 1050,
+     "w": 500,
+     "h": 150,
+     "t": 1.6552
+    }
+   ],
+   "pousse_texte": 1.02
+  },
+  {
+   "id": "S4",
+   "type": "mots",
+   "fin": 13.876,
+   "pourquoi": "idée 4 : LA TAXE ZUCMAN, 2 % au-dessus de 100 M€, n° du scrutin",
+   "blocs": [
+    {
+     "police": "impact",
+     "couleur": "blanc",
+     "lignes": [
+      "LA TAXE"
+     ],
+     "y": 360,
+     "w": 710,
+     "h": 200,
+     "t": 0.0
+    },
+    {
+     "police": "didone",
+     "couleur": "rouge",
+     "lignes": [
+      "ZUCMAN"
+     ],
+     "y": 660,
+     "w": 1030,
+     "h": 480,
+     "etire": 2.4,
+     "geant": true,
+     "t": 0.8276
+    },
+    {
+     "police": "impact",
+     "couleur": "blanc",
+     "lignes": [
+      "2 % SUR LES",
+      "PATRIMOINES DE PLUS DE",
+      "100 MILLIONS D’EUROS"
+     ],
+     "y": 1060,
+     "w": 710,
+     "h": 70,
+     "t": 1.6552
+    },
+    {
+     "police": "impact",
+     "couleur": "blanc",
+     "lignes": [
+      "SCRUTIN PUBLIC N°3300",
+      "ASSEMBLÉE NATIONALE · 31/10/2025"
+     ],
+     "y": 1330,
+     "w": 640,
+     "h": 46,
+     "initiale": false,
+     "t": 2.15176
+    }
+   ],
+   "pousse_texte": 1.02
+  }
+ ]
+}

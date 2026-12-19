@@ -1,0 +1,333 @@
+{
+ "id": "N1",
+ "lot": "lot12",
+ "figure": "Jean-Luc Mélenchon",
+ "style": "Pictogramme pochoir",
+ "note": "Marche pour la 6e République, Paris, 20 mars 2022 (source lot7/sources/R8-marche2022-monde.mp4, discours repris par la chaîne officielle). Phrase entière, 16 mots, sans chiffre : « Un autre monde est nécessaire, et parce qu'il est nécessaire, alors nous allons le rendre possible. » Avant le drop : mots + pictogrammes (globe, sablier, porte). Le drop tombe dans la pause avant « alors » ; la voix continue sur la figure en synchro, nouveaux mots seulement.",
+ "sources": {
+  "M": {
+   "fichier": "lot7/sources/R8-marche2022-monde.mp4",
+   "fps": 30,
+   "url": "https://www.youtube.com/watch?v=Zlwij7ZXLts",
+   "zone": [
+    1000,
+    0,
+    1700,
+    1080
+   ],
+   "logo": [
+    1605,
+    30,
+    1845,
+    180
+   ]
+  },
+  "G": {
+   "fichier": "lot7/sources/R8-marche2022-geste.mp4",
+   "fps": 30,
+   "url": "https://www.youtube.com/watch?v=Zlwij7ZXLts",
+   "zone": [
+    500,
+    0,
+    1700,
+    1080
+   ],
+   "logo": [
+    1605,
+    30,
+    1845,
+    180
+   ]
+  }
+ },
+ "voix": {
+  "src": "M",
+  "in": 12.7,
+  "out": 19.68,
+  "a": 0.0,
+  "gain_db": "auto"
+ },
+ "mots": [
+  [
+   "UN",
+   12.78
+  ],
+  [
+   "AUTRE",
+   13.02
+  ],
+  [
+   "MONDE",
+   13.4
+  ],
+  [
+   "EST",
+   13.9
+  ],
+  [
+   "NÉCESSAIRE",
+   14.08
+  ],
+  [
+   "ET",
+   14.52
+  ],
+  [
+   "PARCE",
+   15.44
+  ],
+  [
+   "QU'IL",
+   15.72
+  ],
+  [
+   "EST",
+   16.1
+  ],
+  [
+   "NÉCESSAIRE",
+   16.24
+  ],
+  [
+   "ALORS",
+   17.56
+  ],
+  [
+   "NOUS",
+   17.74
+  ],
+  [
+   "ALLONS",
+   18.04
+  ],
+  [
+   "LE",
+   18.36
+  ],
+  [
+   "RENDRE",
+   18.48
+  ],
+  [
+   "POSSIBLE",
+   19.0
+  ]
+ ],
+ "rouge": [
+  4,
+  9,
+  15
+ ],
+ "son": {
+  "fichier": "lot12/sons/N1-leto-aya-kiffeuse_complet.wav",
+  "url": "https://www.youtube.com/watch?v=x8S0M0gsZSs",
+  "debut": 22.625,
+  "drop": 4.77,
+  "frappes": [
+   4.77,
+   5.296,
+   5.822,
+   7.279,
+   7.928,
+   8.981,
+   10.033,
+   11.086,
+   11.484
+  ]
+ },
+ "plans": [
+  {
+   "id": "txt",
+   "type": "pochoir",
+   "fin": "drop",
+   "textes": [
+    {
+     "mots": [
+      0,
+      3
+     ],
+     "lignes": [
+      2,
+      1
+     ]
+    },
+    {
+     "mots": [
+      3,
+      5
+     ],
+     "lignes": [
+      1,
+      1
+     ]
+    },
+    {
+     "mots": [
+      5,
+      10
+     ],
+     "lignes": [
+      2,
+      2,
+      1
+     ]
+    }
+   ],
+   "picto": [
+    {
+     "nom": "globe",
+     "de": 0,
+     "entree": "cut",
+     "sortie": {
+      "effet": "dissout",
+      "de": "mot:4",
+      "n": 16
+     }
+    },
+    {
+     "nom": "sablier",
+     "de": 1.85,
+     "entree": "pop",
+     "sortie": {
+      "effet": "cut",
+      "de": "mot:6"
+     }
+    },
+    {
+     "nom": "porte",
+     "de": "mot:6",
+     "entree": "pop",
+     "sortie": {
+      "effet": "cut",
+      "de": "mot:9"
+     }
+    },
+    {
+     "nom": "porte_ouverte",
+     "de": "mot:9",
+     "entree": "pop"
+    }
+   ],
+   "pourquoi": "la phrase mot à mot sous le pictogramme : le globe (un autre monde) se dissout sur « nécessaire », le sablier (urgence), puis une porte qui s'ouvre sur « parce qu'il est nécessaire »"
+  },
+  {
+   "id": "voix",
+   "type": "plan",
+   "src": "M",
+   "t": "synchro",
+   "visage": [
+    1380,
+    260
+   ],
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "fin": 7.279,
+   "flash": true,
+   "picto": [
+    {
+     "nom": "porte_ouverte",
+     "de": "drop",
+     "entree": "cut",
+     "sortie": {
+      "effet": "eclate",
+      "de": "drop",
+      "n": 14
+     }
+    }
+   ],
+   "textes": [
+    {
+     "mots": [
+      10,
+      13
+     ],
+     "lignes": [
+      2,
+      1
+     ]
+    },
+    {
+     "mots": [
+      13,
+      16
+     ],
+     "lignes": [
+      2,
+      1
+     ]
+    }
+   ],
+   "punch": [
+    5.296,
+    5.822
+   ],
+   "pourquoi": "drop dans la pause : flash, la porte éclate sur la figure ; elle dit la suite en synchro (« alors nous allons le rendre possible »), mots nouveaux seulement"
+  },
+  {
+   "id": "geste1",
+   "type": "plan",
+   "src": "G",
+   "t": 0.8,
+   "visage": [
+    1040,
+    240
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "fin": 8.981,
+   "punch": [
+    7.928
+   ],
+   "pourquoi": "la figure à la tribune, tête haute, le bras qui parle ; musique seule"
+  },
+  {
+   "id": "geste2",
+   "type": "plan",
+   "src": "G",
+   "t": 4.8,
+   "visage": [
+    1040,
+    240
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "fin": 11.086,
+   "punch": [
+    10.033
+   ],
+   "pourquoi": "le bras tendu vers la foule"
+  },
+  {
+   "id": "final",
+   "type": "plan",
+   "src": "G",
+   "t": 23.5,
+   "visage": [
+    840,
+    280
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "fin": 14.3,
+   "libre": true,
+   "punch": [
+    11.484
+   ],
+   "lignes": [
+    "JEAN-LUC MÉLENCHON",
+    "2027"
+   ],
+   "y": 0.46,
+   "lignes_t": 0.4,
+   "pourquoi": "carton final posé sur la figure (règle DA), fondu au noir"
+  }
+ ]
+}

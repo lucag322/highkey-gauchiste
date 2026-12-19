@@ -1,0 +1,530 @@
+{
+ "id": "K5-test",
+ "lot": "lot9",
+ "figure": "Manuel Bompard",
+ "style": "Karaoké discours",
+ "note": "Test du générateur karaoke.py : K5 (validé, lot 9) refait, mêmes plans et mêmes coupes.",
+ "sources": {
+  "MAUB": {
+   "fichier": "lot9/sources/K5-bompard-maubeuge-dividendes.mp4",
+   "fps": 25,
+   "zone": [
+    0,
+    0,
+    1920,
+    780
+   ]
+  },
+  "SAL": {
+   "fichier": "lot9/sources/K5-bompard-maubeuge-salle.mp4",
+   "fps": 25,
+   "zone": [
+    0,
+    0,
+    1920,
+    1080
+   ]
+  },
+  "LT": {
+   "fichier": "lot9/sources/K5-latribune-billets.mp4",
+   "fps": 25,
+   "zone": [
+    0,
+    0,
+    1920,
+    1080
+   ]
+  },
+  "LU": {
+   "fichier": "lot9/sources/K5-cdanslair-lu-fermeture.mp4",
+   "fps": 25,
+   "zone": [
+    0,
+    0,
+    1700,
+    890
+   ]
+  },
+  "VIS": {
+   "fichier": "lot9/sources/K5-france3-viskase-delocalisation.mp4",
+   "fps": 25,
+   "zone": [
+    0,
+    0,
+    1670,
+    880
+   ]
+  },
+  "LCI": {
+   "fichier": "lot9/sources/K5-lci-dividendes-records.mp4",
+   "fps": 25,
+   "zone": [
+    0,
+    0,
+    1920,
+    1080
+   ]
+  }
+ },
+ "voix": {
+  "src": "MAUB",
+  "in": 74.395,
+  "out": 81.2,
+  "a": 0.995,
+  "gain_db": "auto"
+ },
+ "mots": [
+  [
+   "Une",
+   74.4
+  ],
+  [
+   "petite",
+   74.62
+  ],
+  [
+   "minorité",
+   74.86
+  ],
+  [
+   "Elle",
+   75.34
+  ],
+  [
+   "a",
+   75.46
+  ],
+  [
+   "pris",
+   75.54
+  ],
+  [
+   "l’argent",
+   75.64
+  ],
+  [
+   "public",
+   75.92
+  ],
+  [
+   "elle",
+   76.67
+  ],
+  [
+   "a",
+   76.74
+  ],
+  [
+   "supprimé",
+   76.82
+  ],
+  [
+   "les",
+   77.18
+  ],
+  [
+   "emplois",
+   77.36
+  ],
+  [
+   "elle",
+   77.98
+  ],
+  [
+   "a",
+   78.06
+  ],
+  [
+   "délocalisé",
+   78.14
+  ],
+  [
+   "les",
+   78.72
+  ],
+  [
+   "usines",
+   78.9
+  ],
+  [
+   "et",
+   79.47
+  ],
+  [
+   "elle",
+   79.56
+  ],
+  [
+   "a",
+   79.68
+  ],
+  [
+   "placé",
+   79.76
+  ],
+  [
+   "ça",
+   80.08
+  ],
+  [
+   "dans",
+   80.15
+  ],
+  [
+   "des",
+   80.34
+  ],
+  [
+   "dividendes",
+   80.52
+  ]
+ ],
+ "textes": [
+  {
+   "mots": [
+    0,
+    3
+   ]
+  },
+  {
+   "mots": [
+    3,
+    8
+   ]
+  },
+  {
+   "mots": [
+    8,
+    13
+   ]
+  },
+  {
+   "mots": [
+    13,
+    18
+   ]
+  },
+  {
+   "mots": [
+    18,
+    23
+   ]
+  },
+  {
+   "mots": [
+    23,
+    26
+   ]
+  }
+ ],
+ "son": {
+  "fichier": "lot9/sons/K5-discobitch-bourgeoisie_complet.wav",
+  "url": "https://www.youtube.com/watch?v=QKVQ2r-_zQk",
+  "debut": 170.82000000000002,
+  "drop": 8.325,
+  "frappes": [
+   0.103,
+   0.364,
+   0.604,
+   0.72,
+   0.831,
+   0.968,
+   1.068,
+   1.303,
+   1.54,
+   1.657,
+   1.769,
+   2.005,
+   2.24,
+   2.478,
+   2.595,
+   2.708,
+   2.839,
+   2.944,
+   3.059,
+   3.177,
+   3.412,
+   3.53,
+   3.643,
+   3.778,
+   3.878,
+   3.996,
+   4.113,
+   4.353,
+   4.467,
+   4.582,
+   4.928,
+   5.051,
+   5.521,
+   5.99,
+   7.399,
+   7.867,
+   8.325,
+   8.8,
+   9.271,
+   9.738,
+   9.981,
+   10.101,
+   10.208,
+   10.449,
+   10.679,
+   10.923,
+   11.042,
+   11.143,
+   11.395,
+   11.515,
+   11.611,
+   11.863,
+   11.981,
+   12.081,
+   12.332,
+   12.455,
+   12.549,
+   12.789,
+   13.019,
+   13.471,
+   13.727,
+   13.853,
+   13.957,
+   14.197,
+   14.423,
+   14.676,
+   14.792,
+   14.894,
+   15.361,
+   15.614,
+   15.734,
+   15.831,
+   16.08,
+   16.299,
+   16.67,
+   16.769,
+   17.237,
+   17.478,
+   17.607,
+   17.706,
+   17.945,
+   18.178,
+   18.425,
+   18.541,
+   18.645,
+   18.891,
+   19.014,
+   19.107,
+   19.363,
+   19.48,
+   19.581,
+   19.818
+  ]
+ },
+ "plans": [
+  {
+   "id": "O1",
+   "type": "plan",
+   "src": "MAUB",
+   "t": "synchro",
+   "fin": 1.769,
+   "visage": [
+    960,
+    260
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "pourquoi": "ouverture synchro : Bompard au pupitre de Maubeuge"
+  },
+  {
+   "id": "F2",
+   "type": "plan",
+   "src": "LT",
+   "t": 9.6,
+   "fin": 3.177,
+   "fixe": [
+    960,
+    540
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "pourquoi": "Elle a pris l'argent public : billets de la Banque de France"
+  },
+  {
+   "id": "F3",
+   "type": "plan",
+   "src": "VIS",
+   "t": 8.3,
+   "fin": 4.467,
+   "fixe": [
+    1450,
+    430
+   ],
+   "vh": 760,
+   "pourquoi": "elle a supprimé les emplois : salariés de Viskase devant l'usine"
+  },
+  {
+   "id": "F4",
+   "type": "plan",
+   "src": "VIS",
+   "t": 3.05,
+   "fin": 5.99,
+   "fixe": [
+    930,
+    440
+   ],
+   "pourquoi": "elle a délocalisé les usines : grille enchaînée de l'usine Viskase"
+  },
+  {
+   "id": "F5",
+   "type": "plan",
+   "src": "MAUB",
+   "t": "synchro",
+   "fin": "drop",
+   "visage": [
+    960,
+    260
+   ],
+   "zoom": [
+    1.22,
+    1.342
+   ],
+   "pourquoi": "retour synchro, plus serré, poussée lente jusqu'au drop"
+  },
+  {
+   "id": "R1",
+   "type": "plan",
+   "src": "MAUB",
+   "t": 30.9,
+   "fin": 9.271,
+   "fixe": [
+    945,
+    390
+   ],
+   "zoom": [
+    1.0,
+    1.03
+   ],
+   "pourquoi": "drop : Bompard index levé"
+  },
+  {
+   "id": "R2",
+   "type": "plan",
+   "src": "VIS",
+   "t": 0.2,
+   "fin": 10.208,
+   "fixe": [
+    700,
+    440
+   ],
+   "pourquoi": "camion devant la grille de Viskase"
+  },
+  {
+   "id": "R3",
+   "type": "plan",
+   "src": "SAL",
+   "t": 26.0,
+   "fin": 11.143,
+   "visage": [
+    955,
+    471
+   ],
+   "vh": 600,
+   "zoom": [
+    1.0,
+    1.03
+   ],
+   "pourquoi": "Bompard sourit sur scène, la salle applaudit"
+  },
+  {
+   "id": "R4",
+   "type": "plan",
+   "src": "LT",
+   "t": 4.1,
+   "fin": 12.081,
+   "fixe": [
+    960,
+    540
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "pourquoi": "planches de billets sous les rouleaux"
+  },
+  {
+   "id": "R5",
+   "type": "plan",
+   "src": "MAUB",
+   "t": 93.9,
+   "fin": 13.019,
+   "visage": [
+    960,
+    260
+   ],
+   "pourquoi": "Bompard bras tendu vers la salle"
+  },
+  {
+   "id": "R6",
+   "type": "plan",
+   "src": "SAL",
+   "t": 5.6,
+   "fin": 13.957,
+   "auto": true,
+   "zoom": [
+    1.0,
+    1.03
+   ],
+   "pourquoi": "le public filme la scène, vu de dos"
+  },
+  {
+   "id": "R7",
+   "type": "plan",
+   "src": "LU",
+   "t": 48.0,
+   "fin": 14.894,
+   "fixe": [
+    560,
+    445
+   ],
+   "pourquoi": "l'usine LU de Château-Thierry et les salariés"
+  },
+  {
+   "id": "R8",
+   "type": "plan",
+   "src": "SAL",
+   "t": 21.0,
+   "fin": 15.831,
+   "visage": [
+    1412,
+    450
+   ],
+   "vh": 600,
+   "zoom": [
+    1.0,
+    1.03
+   ],
+   "pourquoi": "Bompard au micro sur scène, la salle applaudit"
+  },
+  {
+   "id": "DOC",
+   "type": "document",
+   "src": "LCI",
+   "t": 8.0,
+   "boite": [
+    330,
+    92,
+    1830,
+    808
+   ],
+   "titre": [
+    348,
+    868,
+    1838,
+    932
+   ],
+   "fin": 18.645,
+   "pourquoi": "document d'époque : graphique LCI Dividendes records pour le CAC 40 (10/01/2020)"
+  }
+ ]
+}

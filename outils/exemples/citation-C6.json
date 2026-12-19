@@ -1,0 +1,37 @@
+{
+ "id": "C6-test",
+ "lot": "lot4",
+ "figure": "Rima Hassan",
+ "note": "Test du générateur citation.py : C6 (validé, lot 4) refait, mêmes plans et mêmes coupes.",
+ "sources": {
+  "SA": {"fichier": "lot3/sources/A7-hassan-strasbourg-a.mp4", "fps": 30, "url": "https://www.youtube.com/watch?v=lML9ZGssEac", "zone": [130, 0, 1600, 912]},
+  "SB": {"fichier": "lot3/sources/A7-hassan-strasbourg-b.mp4", "fps": 30, "url": "https://www.youtube.com/watch?v=lML9ZGssEac", "zone": [130, 0, 1600, 912]},
+  "SC": {"fichier": "lot3/sources/A7-hassan-strasbourg-c.mp4", "fps": 30, "url": "https://www.youtube.com/watch?v=lML9ZGssEac", "zone": [130, 0, 1600, 912]}
+ },
+ "voix": {"src": "SB", "in": 16.23, "out": 25.32, "a": 0.0, "gain_db": "auto"},
+ "mots": [["QUAND", 16.38], ["UN", 16.60], ["POUVOIR", 16.90], ["COMMENCE", 18.097], ["À", 18.46], ["CONFONDRE", 19.00],
+          ["CONTESTATION", 20.33], ["ET", 21.46], ["MENACE", 21.58], ["CE", 22.563], ["N’EST", 22.62], ["PAS", 22.76], ["LA", 22.86],
+          ["SÉCURITÉ", 23.00], ["QU’IL", 23.46], ["PROTÈGE", 23.64], ["C’EST", 24.46], ["SA", 24.56], ["COMPLICITÉ", 24.72]],
+ "rouge": [8, 18],
+ "son": {"fichier": "lot4/sons/C6-sdm-bolide-allemand_complet.wav", "url": "https://youtu.be/WcX37NouKxw", "debut": 58.435, "drop": 9.725},
+ "plans": [
+  {"id": "Q1", "type": "noir", "fin_mot": 3, "textes": [{"mots": [0, 3], "lignes": [2, 1]}], "pourquoi": "QUAND UN / POUVOIR sur noir"},
+  {"id": "Q2", "type": "plan", "src": "SB", "t": "synchro", "fixe": [875, 540], "zone": [0, 0, 1600, 1080], "zoom": [1.0, 1.08], "fin": 4.07,
+   "textes": [{"mots": [3, 6], "lignes": [2, 1], "em": 124}], "pourquoi": "plan large de la scène, au pupitre, synchro"},
+  {"id": "Q3", "type": "noir", "fin": 6.31, "textes": [{"mots": [6, 9], "lignes": [1, 2], "tr": 0.04}], "pourquoi": "CONTESTATION / ET MENACE sur noir"},
+  {"id": "Q4", "type": "plan", "src": "SB", "t": "synchro", "visage": [1000, 260], "zoom": [1.05, 1.12], "fin": 8.09,
+   "textes": [{"mots": [9, 16], "lignes": [3, 2, 2], "em": 112}], "pourquoi": "gros plan au pupitre, synchro labiale"},
+  {"id": "Q5", "type": "plan", "src": "SB", "t": "synchro", "visage": [1000, 260], "zoom": [1.2, 1.3], "fin": "drop",
+   "textes": [{"mots": [16, 19], "lignes": [2, 1], "em": 124}], "pourquoi": "même plan resserré (punch-in), coupe au drop"},
+  {"id": "B01", "type": "plan", "src": "SC", "t": 1.0, "fixe": [960, 540], "zone": [0, 0, 1600, 1080], "ralenti": 50, "fin": 11.52,
+   "pourquoi": "drop : salle comble vue du fond, bras levés"},
+  {"id": "B02", "type": "plan", "src": "SA", "t": 31.02, "visage": [1000, 420], "ralenti": 40, "zoom": [1.0, 1.03], "dx": -0.17, "fin": 13.34,
+   "pourquoi": "lève le poing au pupitre"},
+  {"id": "B03", "type": "plan", "src": "SA", "t": 14.4, "visage": [1000, 260], "ralenti": 50, "zoom": [1.0, 1.06], "fin": 15.155,
+   "pourquoi": "regard levé vers la salle"},
+  {"id": "B04", "type": "plan", "src": "SA", "t": 21.0, "fixe": [1250, 720], "zone": [0, 0, 1600, 1080], "ralenti": 50, "zoom": [1.35, 1.42], "gain": 1.4, "fin": 16.98,
+   "pourquoi": "la salle pleine vue de la scène"},
+  {"id": "B05", "type": "plan", "src": "SC", "t": 30.5, "visage": [600, 330], "ralenti": 50, "zoom": [1.0, 1.06], "fin": 19.165, "libre": true,
+   "pourquoi": "éclat de rire, main levée près du visage, fondu au noir"}
+ ]
+}

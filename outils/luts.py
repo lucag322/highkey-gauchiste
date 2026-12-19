@@ -2,6 +2,7 @@
 import numpy as np, os
 OUT = "/Users/luca.grousset/Movies/highkey-gauchiste/_claude/luts"
 N = 33
+os.makedirs(OUT, exist_ok=True)
 def write(name, fn):
     g = np.linspace(0, 1, N, dtype=np.float64)
     b, gg, r = np.meshgrid(g, g, g, indexing="ij")   # .cube : R varie le plus vite

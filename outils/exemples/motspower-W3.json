@@ -1,0 +1,481 @@
+{
+ "id": "W3-test",
+ "lot": "lot9",
+ "figure": "Sébastien Delogu",
+ "note": "Test du générateur motspower.py : W3 (validé, lot 9) refait, mêmes plans et mêmes coupes.",
+ "sources": {
+  "AN": {
+   "fichier": "lot9/sources/W3-delogu-assemblee-2023.mp4",
+   "fps": 25,
+   "url": "https://www.youtube.com/watch?v=H_udwicld7k",
+   "zone": [
+    360,
+    0,
+    1545,
+    1080
+   ]
+  }
+ },
+ "voix": {
+  "src": "AN",
+  "in": 22.0,
+  "out": 27.68,
+  "a": 0.0,
+  "gain_db": "auto"
+ },
+ "mots": [
+  [
+   "MOI,",
+   22.16
+  ],
+  [
+   "JE",
+   22.5
+  ],
+  [
+   "VIENS",
+   22.54
+  ],
+  [
+   "DES",
+   22.68
+  ],
+  [
+   "QUARTIERS",
+   22.82
+  ],
+  [
+   "NORD",
+   23.12
+  ],
+  [
+   "DE",
+   23.28
+  ],
+  [
+   "MARSEILLE.",
+   23.4
+  ],
+  [
+   "ET",
+   24.02
+  ],
+  [
+   "SI",
+   24.32
+  ],
+  [
+   "VOUS",
+   24.46
+  ],
+  [
+   "VOULEZ",
+   24.6
+  ],
+  [
+   "VOIR",
+   24.86
+  ],
+  [
+   "LA",
+   25.06
+  ],
+  [
+   "DISCRIMINATION,",
+   25.2
+  ],
+  [
+   "VOUS",
+   25.94
+  ],
+  [
+   "N’AVEZ",
+   26.06
+  ],
+  [
+   "QU’À",
+   26.22
+  ],
+  [
+   "VENIR",
+   26.4
+  ],
+  [
+   "Y",
+   26.58
+  ],
+  [
+   "METTRE",
+   26.74
+  ],
+  [
+   "LES",
+   26.92
+  ],
+  [
+   "PIEDS.",
+   27.1
+  ]
+ ],
+ "rouge": [
+  7,
+  14,
+  22
+ ],
+ "textes": [
+  {
+   "mots": [
+    0,
+    8
+   ],
+   "lignes": [
+    4,
+    2,
+    2
+   ]
+  },
+  {
+   "mots": [
+    8,
+    15
+   ],
+   "lignes": [
+    4,
+    2,
+    1
+   ]
+  },
+  {
+   "mots": [
+    15,
+    23
+   ],
+   "lignes": [
+    3,
+    3,
+    2
+   ]
+  }
+ ],
+ "power": [
+  {
+   "lignes": [
+    "QUARTIERS",
+    "NORD"
+   ],
+   "plans": [
+    "papier",
+    "bras"
+   ]
+  },
+  {
+   "lignes": [
+    "DE",
+    "MARSEILLE."
+   ],
+   "plans": [
+    "pointe"
+   ]
+  },
+  {
+   "lignes": [
+    "VOIR LA",
+    "DISCRIMINATION"
+   ],
+   "plans": [
+    "crie"
+   ]
+  },
+  {
+   "lignes": [
+    "VENIR Y",
+    "METTRE",
+    "LES PIEDS."
+   ],
+   "plans": [
+    "poing",
+    "proche"
+   ]
+  }
+ ],
+ "son": {
+  "fichier": "lot9/sons/W3-bilouki-tchebe2x_complet.wav",
+  "url": "https://www.youtube.com/watch?v=k2U4JiHPoPk",
+  "debut": 66.756,
+  "drop": 5.7062,
+  "frappes": [
+   1.8972,
+   3.3229,
+   5.7062,
+   6.6592,
+   7.791,
+   9.0385,
+   10.9419,
+   11.6001,
+   13.3253,
+   14.7514
+  ]
+ },
+ "plans": [
+  {
+   "id": "longA",
+   "type": "plan",
+   "src": "AN",
+   "t": "synchro",
+   "visage": [
+    780,
+    225
+   ],
+   "vh": 1080,
+   "zoom": [
+    1.0,
+    1.03
+   ],
+   "haut": 0.14,
+   "effet": "cut",
+   "flou_texte": true,
+   "fin": 1.8972,
+   "pourquoi": "Assemblée 06/12/2023, son synchrone",
+   "zone": [
+    360,
+    0,
+    1545,
+    1080
+   ]
+  },
+  {
+   "id": "longB",
+   "type": "plan",
+   "src": "AN",
+   "t": "synchro",
+   "visage": [
+    780,
+    225
+   ],
+   "vh": 900,
+   "zoom": [
+    1.0,
+    1.03
+   ],
+   "haut": 0.16,
+   "effet": "cut",
+   "flou_texte": true,
+   "fin": 3.3229,
+   "pourquoi": "même plan synchro, plus serré sur la frappe",
+   "zone": [
+    360,
+    0,
+    1545,
+    1080
+   ]
+  },
+  {
+   "id": "longC",
+   "type": "plan",
+   "src": "AN",
+   "t": "synchro",
+   "visage": [
+    780,
+    225
+   ],
+   "vh": 750,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "haut": 0.17,
+   "effet": "cut",
+   "flou_texte": true,
+   "fin": "drop",
+   "pourquoi": "même plan synchro, plus serré",
+   "zone": [
+    360,
+    0,
+    1545,
+    1080
+   ]
+  },
+  {
+   "id": "papier",
+   "type": "plan",
+   "src": "AN",
+   "t": 102.85,
+   "visage": [
+    840,
+    240
+   ],
+   "vh": 1080,
+   "zoom": [
+    1.0,
+    1.03
+   ],
+   "haut": 0.16,
+   "effet": "drop",
+   "flou_texte": true,
+   "fin": 6.6592,
+   "pourquoi": "lève sa feuille, voix forte",
+   "zone": [
+    360,
+    0,
+    1545,
+    1080
+   ]
+  },
+  {
+   "id": "bras",
+   "type": "plan",
+   "src": "AN",
+   "t": 114.3,
+   "visage": [
+    900,
+    240
+   ],
+   "vh": 1080,
+   "zoom": [
+    1.0,
+    1.03
+   ],
+   "haut": 0.16,
+   "effet": "whip",
+   "flou_texte": true,
+   "fin": 7.791,
+   "pourquoi": "bras tendu vers les bancs du RN",
+   "zone": [
+    360,
+    0,
+    1545,
+    1080
+   ]
+  },
+  {
+   "id": "pointe",
+   "type": "plan",
+   "src": "AN",
+   "t": 56.8,
+   "visage": [
+    780,
+    240
+   ],
+   "vh": 1080,
+   "zoom": [
+    1.0,
+    1.03
+   ],
+   "haut": 0.16,
+   "effet": "whip",
+   "flou_texte": true,
+   "fin": 9.0385,
+   "pourquoi": "bras tendu, feuille à la main",
+   "zone": [
+    360,
+    0,
+    1545,
+    1080
+   ]
+  },
+  {
+   "id": "crie",
+   "type": "plan",
+   "src": "AN",
+   "t": 91.7,
+   "visage": [
+    900,
+    240
+   ],
+   "vh": 1080,
+   "zoom": [
+    1.0,
+    1.03
+   ],
+   "haut": 0.16,
+   "effet": "whip",
+   "flou_texte": true,
+   "fin": 10.9419,
+   "pourquoi": "interpelle l'hémicycle",
+   "zone": [
+    360,
+    0,
+    1545,
+    1080
+   ]
+  },
+  {
+   "id": "poing",
+   "type": "plan",
+   "src": "AN",
+   "t": 118.4,
+   "visage": [
+    840,
+    240
+   ],
+   "vh": 1080,
+   "zoom": [
+    1.0,
+    1.03
+   ],
+   "haut": 0.16,
+   "effet": "whip",
+   "flou_texte": true,
+   "fin": 11.6001,
+   "pourquoi": "bras levé",
+   "zone": [
+    360,
+    0,
+    1545,
+    1080
+   ]
+  },
+  {
+   "id": "proche",
+   "type": "plan",
+   "src": "AN",
+   "t": 59.95,
+   "visage": [
+    930,
+    210
+   ],
+   "vh": 1080,
+   "zoom": [
+    1.0,
+    1.03
+   ],
+   "haut": 0.16,
+   "effet": "whip",
+   "flou_texte": true,
+   "fin": 13.3253,
+   "pourquoi": "plan plus serré, bras ouverts",
+   "zone": [
+    360,
+    0,
+    1545,
+    1080
+   ]
+  },
+  {
+   "id": "face",
+   "type": "plan",
+   "src": "AN",
+   "t": 124.2,
+   "visage": [
+    960,
+    300
+   ],
+   "vh": 1080,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "haut": 0.16,
+   "effet": "whip",
+   "flou_texte": true,
+   "fin": 14.7514,
+   "pourquoi": "autre caméra, de face, fin",
+   "zone": [
+    360,
+    0,
+    1545,
+    1080
+   ]
+  }
+ ]
+}

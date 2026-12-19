@@ -1,0 +1,31 @@
+{
+ "id": "P5-test",
+ "lot": "lot9",
+ "figure": "David Guiraud",
+ "style": "Portrait",
+ "note": "Test du générateur contextes.py : P5 v2 (validé, lot 9) refait, mêmes plans et mêmes coupes.",
+ "sources": {
+  "bur": {"fichier": "lot9/sources/P5-guiraud-mairie-bilan.mp4", "fps": 25, "url": "https://youtu.be/8MVDNDbdYvg", "zone": [526, 0, 1394, 885]},
+  "mar": {"fichier": "lot9/sources/P5-guiraud-fanzone-maroc.mp4", "fps": 25, "url": "https://youtu.be/q7jsM4GpRHM", "zone": [662, 0, 1182, 1080]},
+  "sen": {"fichier": "lot9/sources/P5-guiraud-fanzone-senegal.mp4", "fps": 25, "url": "https://youtu.be/kuGSSTyIGiw", "zone": [576, 0, 1344, 1080]},
+  "elu": {"fichier": "lot9/sources/P5-guiraud-election-maire.mp4", "fps": 25, "url": "https://youtu.be/a1cgZRjfYpE", "zone": [572, 0, 1344, 800]}
+ },
+ "voix": {"src": "bur", "in": 8.16, "out": 14.06, "a": 0.16, "gain_db": "auto"},
+ "mots": [["Une", 8.16], ["qualité", 8.34], ["importante,", 8.7], ["la", 9.82], ["probité.", 10.32], ["Nous", 11.14], ["ne", 11.56], ["nous", 11.86],
+          ["servons", 12.0], ["pas,", 12.36], ["nous", 12.6], ["servons", 12.7], ["les", 13.1], ["habitants.", 13.56]],
+ "glow": "#FF9678",
+ "textes": [{"mots": [0, 3], "lignes": [2, 1]}, {"mots": [3, 5]}, {"mots": [5, 10], "lignes": [3, 2]}, {"mots": [10, 14], "lignes": [2, 2]}],
+ "son": {"fichier": "lot9/sons/P5-jeune-morty-oasis_complet.wav", "url": "https://www.youtube.com/watch?v=iSJzXMdjWGs", "debut": 25.94, "drop": 6.1, "bpm": 120},
+ "plans": [
+  {"id": "A", "type": "plan", "src": "bur", "t": "synchro", "visage": [900, 330], "vh": 880, "zoom": [1.0, 1.03], "expo": 0.96, "bloom": 0.55,
+   "punch": [3.1333, 4.6], "fin": "drop", "pourquoi": "hook : à son bureau de maire, face caméra, voix synchro"},
+  {"id": "B", "type": "plan", "src": "mar", "t": 56.0, "visage": [900, 300], "vh": 920, "expo": 1.10, "punch": [7.1], "fin": 8.1,
+   "power": [["LA", "blanc", 120], ["PROBITÉ", "rouge", 200]], "pourquoi": "drop : fan zone France-Maroc, au balcon micro en main"},
+  {"id": "C", "type": "plan", "src": "sen", "t": 3.0, "visage": [990, 330], "vh": 1080, "bloom": 0.9, "punch": [9.0], "fin": 10.1,
+   "power": [["NOUS NE NOUS", "blanc", 110], ["SERVONS", "blanc", 140], ["PAS", "rouge", 200]], "pourquoi": "fan zone au stade : il marche vers les tribunes"},
+  {"id": "D", "type": "plan", "src": "sen", "t": 12.0, "visage": [990, 360], "vh": 1080, "bloom": 0.9, "punch": [11.0], "fin": 12.1,
+   "power": [["NOUS SERVONS", "blanc", 110], ["LES", "blanc", 110], ["HABITANTS", "rouge", 200]], "pourquoi": "fan zone au stade : micro face aux tribunes"},
+  {"id": "E", "type": "plan", "src": "elu", "t": 5.0, "visage": [1000, 230], "vh": 800, "expo": 1.05, "punch": [13.0, 14.1], "fin": 15.0, "libre": true,
+   "pourquoi": "fin : conseil municipal, écharpe tricolore, fondu au noir"}
+ ]
+}

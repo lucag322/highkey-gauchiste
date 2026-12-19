@@ -1,0 +1,568 @@
+{
+ "id": "J1",
+ "lot": "lot12",
+ "figure": "Jean-Luc Mélenchon",
+ "sources": {
+  "P": {
+   "fichier": "lot12/sources/J1-brut2026-2512.mp4",
+   "fps": 25,
+   "url": "https://www.dailymotion.com/video/xbrudym",
+   "zone": [
+    0,
+    0,
+    1500,
+    1080
+   ]
+  },
+  "C": {
+   "fichier": "lot12/sources/J1-conv01.mp4",
+   "fps": 60,
+   "url": "https://youtu.be/pxjsZK_fkO4",
+   "zone": [
+    0,
+    0,
+    1750,
+    1080
+   ]
+  },
+  "K": {
+   "fichier": "lot12/sources/J1-clermont04.mp4",
+   "fps": 60,
+   "url": "https://www.youtube.com/watch?v=VFwmKL5OL-Q",
+   "zone": [
+    0,
+    0,
+    1750,
+    1080
+   ]
+  },
+  "A": {
+   "fichier": "lot12/sources/J1-marseille-arrivee.mp4",
+   "fps": 30,
+   "url": "https://www.youtube.com/watch?v=9LTiJl-Egro",
+   "zone": [
+    0,
+    0,
+    1920,
+    1080
+   ]
+  },
+  "F": {
+   "fichier": "lot12/sources/J1-marseille-fin.mp4",
+   "fps": 30,
+   "url": "https://www.youtube.com/watch?v=9LTiJl-Egro",
+   "zone": [
+    0,
+    0,
+    1920,
+    1080
+   ]
+  },
+  "T": {
+   "fichier": "lot12/sources/J1-toulouse-foule.mp4",
+   "fps": 30,
+   "url": "https://www.youtube.com/watch?v=aBeKkIzT3ts",
+   "zone": [
+    0,
+    0,
+    1500,
+    1080
+   ]
+  }
+ },
+ "voix": {
+  "src": "P",
+  "in": 4.08,
+  "out": 9.45,
+  "a": 0.0,
+  "gain_db": "auto"
+ },
+ "mots": [
+  [
+   "SI",
+   4.12
+  ],
+  [
+   "NOUS",
+   4.44
+  ],
+  [
+   "ARRIVONS",
+   4.62
+  ],
+  [
+   "AU",
+   5.02
+  ],
+  [
+   "DEUXIÈME",
+   5.16
+  ],
+  [
+   "TOUR",
+   5.44
+  ],
+  [
+   "TOUT",
+   6.1
+  ],
+  [
+   "EST",
+   6.26
+  ],
+  [
+   "CHANGÉ",
+   6.46
+  ],
+  [
+   "PARCE",
+   7.08
+  ],
+  [
+   "QUE",
+   7.4
+  ],
+  [
+   "JE",
+   7.62
+  ],
+  [
+   "VOUS",
+   7.72
+  ],
+  [
+   "LE",
+   7.88
+  ],
+  [
+   "DIS",
+   7.96
+  ],
+  [
+   "À",
+   8.26
+  ],
+  [
+   "CE",
+   8.36
+  ],
+  [
+   "MOMENT-LÀ",
+   8.46
+  ],
+  [
+   "ON",
+   8.86
+  ],
+  [
+   "GAGNERA",
+   8.9
+  ]
+ ],
+ "rouge": [
+  18,
+  19
+ ],
+ "son": {
+  "fichier": "lot12/sons/J1-mauvaisdjo-maladie_complet.wav",
+  "url": "https://www.youtube.com/watch?v=6yxRvLRKEPw",
+  "titre": "Mauvais Djo – Maladie (Cheveux blonds)",
+  "debut": 0.0,
+  "drop": 5.564,
+  "bpm": 130,
+  "frappes": [
+   0.0255,
+   0.2563,
+   0.4871,
+   0.7179,
+   0.9486,
+   1.1794,
+   1.4102,
+   1.6409,
+   1.8717,
+   2.1025,
+   2.3332,
+   2.564,
+   2.7948,
+   3.0255,
+   3.2563,
+   3.4871,
+   3.7178,
+   3.9486,
+   4.1794,
+   4.4102,
+   4.6409,
+   4.8717,
+   5.1025,
+   5.3332,
+   5.564,
+   5.7948,
+   6.0255,
+   6.2563,
+   6.4871,
+   6.7178,
+   6.9486,
+   7.1794,
+   7.4102,
+   7.6409,
+   7.8717,
+   8.1025,
+   8.3332,
+   8.564,
+   8.7948,
+   9.0255,
+   9.2563,
+   9.4871,
+   9.7178,
+   9.9486,
+   10.1794,
+   10.4101,
+   10.6409,
+   10.8717,
+   11.1025,
+   11.3332,
+   11.564,
+   11.7948,
+   12.0255,
+   12.2563,
+   12.4871,
+   12.7178,
+   12.9486,
+   13.1794,
+   13.4101,
+   13.6409,
+   13.8717,
+   14.1025,
+   14.3332,
+   14.564,
+   14.7948,
+   15.0255,
+   15.2563,
+   15.4871,
+   15.7178,
+   15.9486,
+   16.1794,
+   16.4101,
+   16.6409,
+   16.8717,
+   17.1025,
+   17.3332,
+   17.564,
+   17.7948,
+   18.0255,
+   18.2563,
+   18.4871,
+   18.7178,
+   18.9486,
+   19.1794
+  ]
+ },
+ "sondage": {
+  "institut": "Odoxa",
+  "titre": "PRÉSIDENTIELLE",
+  "sous_titre": "INTENTIONS DE VOTE",
+  "sources": [
+   "Source : Odoxa · terrain 2-3 déc. 2026",
+   "1er tour · 929 exprimés (1 302 sondés) · hyp. 1"
+  ],
+  "url": "https://www.odoxa.fr/sondage/aujourdhui-david-lisnard-battrait-marine-le-pen-au-second-tour/",
+  "candidats": [
+   {
+    "nom": "MARINE LE PEN",
+    "pct": 30.5,
+    "photo": "lot12/sources/J1-portraits/lepen.jpg",
+    "tete": [
+     0.46,
+     0.33,
+     1.0
+    ]
+   },
+   {
+    "nom": "JEAN-LUC MÉLENCHON",
+    "pct": 19.5,
+    "photo": "lot12/sources/J1-portraits/melenchon.jpg",
+    "tete": [
+     0.5,
+     0.36,
+     1.0
+    ]
+   },
+   {
+    "nom": "DAVID LISNARD",
+    "pct": 17.5,
+    "photo": "lot12/sources/J1-portraits/lisnard.jpg",
+    "tete": [
+     0.5,
+     0.4,
+     1.0
+    ]
+   },
+   {
+    "nom": "RAPHAËL GLUCKSMANN",
+    "pct": 11.5,
+    "photo": "lot12/sources/J1-portraits/glucksmann.jpg",
+    "tete": [
+     0.5,
+     0.35,
+     1.0
+    ]
+   },
+   {
+    "nom": "ÉDOUARD PHILIPPE",
+    "pct": 9,
+    "photo": "lot12/sources/J1-portraits/philippe.jpg",
+    "tete": [
+     0.565,
+     0.33,
+     0.62
+    ]
+   },
+   {
+    "nom": "ÉRIC ZEMMOUR",
+    "pct": 3.5,
+    "photo": "lot12/sources/J1-portraits/zemmour.jpg",
+    "tete": [
+     0.52,
+     0.33,
+     1.0
+    ]
+   },
+   {
+    "nom": "TEDDY RINER",
+    "pct": 3,
+    "photo": "lot12/sources/J1-portraits/riner.jpg",
+    "tete": [
+     0.62,
+     0.3,
+     1.0
+    ]
+   }
+  ],
+  "mise_en_avant": 1,
+  "variation": "+1,5 PT",
+  "bandeau": {
+   "onglet": "DÉCISION",
+   "puce": "GRAPHIQUE DE SONDAGE",
+   "texte": "MÉLENCHON SECOND, EN HAUSSE"
+  }
+ },
+ "plans": [
+  {
+   "id": "S1",
+   "type": "studio",
+   "fin": "drop",
+   "src": "P",
+   "t": "synchro",
+   "visage": [
+    900,
+    300
+   ],
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "textes": [
+    {
+     "mots": [
+      0,
+      3
+     ]
+    },
+    {
+     "mots": [
+      3,
+      6
+     ]
+    },
+    {
+     "mots": [
+      6,
+      9
+     ]
+    },
+    {
+     "mots": [
+      9,
+      11
+     ]
+    },
+    {
+     "mots": [
+      11,
+      15
+     ]
+    },
+    {
+     "mots": [
+      15,
+      18
+     ]
+    },
+    {
+     "mots": [
+      18,
+      20
+     ]
+    }
+   ],
+   "pourquoi": "plateau de JT, il dit toute la phrase sur l'écran mural, la caméra pousse dans l'écran et atterrit sur le drop juste après « gagnera »"
+  },
+  {
+   "id": "G1",
+   "type": "graphique",
+   "mode": "rafale",
+   "fin": 7.41,
+   "pourquoi": "les barres montent une par une, une barre par demi-temps"
+  },
+  {
+   "id": "G2",
+   "type": "graphique",
+   "mode": "punch",
+   "fin": 8.333,
+   "pourquoi": "Mélenchon en rouge mis en avant, flash, les autres estompées"
+  },
+  {
+   "id": "T1",
+   "type": "tir",
+   "fin": 8.795,
+   "src": "C",
+   "t": 3.4,
+   "zoom": [
+    1.0,
+    1.2
+   ],
+   "visage": [
+    1230,
+    320
+   ],
+   "sens": 1,
+   "pourquoi": "convention : bras levé, fond violet"
+  },
+  {
+   "id": "T2",
+   "type": "tir",
+   "fin": 9.256,
+   "src": "A",
+   "t": 5.0,
+   "zoom": [
+    1.0,
+    1.2
+   ],
+   "visage": [
+    775,
+    250
+   ],
+   "sens": -1,
+   "pourquoi": "Marseille : bras levé devant les drapeaux",
+   "vh": 800
+  },
+  {
+   "id": "T3",
+   "type": "tir",
+   "fin": 9.718,
+   "src": "A",
+   "t": 15.0,
+   "zoom": [
+    1.0,
+    1.2
+   ],
+   "auto": true,
+   "sens": 1,
+   "pourquoi": "Marseille : la foule et les drapeaux"
+  },
+  {
+   "id": "T4",
+   "type": "tir",
+   "fin": 10.179,
+   "src": "F",
+   "t": 14.0,
+   "zoom": [
+    1.0,
+    1.2
+   ],
+   "visage": [
+    1120,
+    310
+   ],
+   "sens": -1,
+   "pourquoi": "Marseille : bras ouverts, ciel clair"
+  },
+  {
+   "id": "T5",
+   "type": "tir",
+   "fin": 10.641,
+   "src": "K",
+   "t": 3.0,
+   "zoom": [
+    1.0,
+    1.2
+   ],
+   "visage": [
+    1090,
+    240
+   ],
+   "sens": 1,
+   "pourquoi": "Clermont-Ferrand : sourire à la tribune",
+   "vh": 900
+  },
+  {
+   "id": "T6",
+   "type": "tir",
+   "fin": 11.102,
+   "src": "F",
+   "t": 17.0,
+   "zoom": [
+    1.0,
+    1.2
+   ],
+   "sens": -1,
+   "pourquoi": "Marseille : il parle, bras tendu, ciel clair",
+   "visage": [
+    935,
+    340
+   ]
+  },
+  {
+   "id": "T7",
+   "type": "tir",
+   "fin": 11.564,
+   "src": "A",
+   "t": 30.0,
+   "zoom": [
+    1.0,
+    1.2
+   ],
+   "visage": [
+    1147,
+    280
+   ],
+   "sens": 1,
+   "pourquoi": "Marseille : les deux mains",
+   "vh": 800
+  },
+  {
+   "id": "FIN",
+   "type": "fin",
+   "fin": 13.41,
+   "src": "C",
+   "t": 1.0,
+   "visage": [
+    1000,
+    330
+   ],
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "cible": 0.2,
+   "sat": 1.0,
+   "lignes": [
+    "JEAN-LUC MÉLENCHON",
+    "2027"
+   ],
+   "pourquoi": "carton final serif + 2027 condensé sur un plan de victoire (convention, bras levé)",
+   "haut": 0.07
+  }
+ ],
+ "suite_source": "phrase entière, mot à mot : lot12/sources/J1-brut2026-2512.mp4, 4,12 → 9,32 s, voix audible en entier (4,08 → 9,45 s) avant le drop"
+}

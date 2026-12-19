@@ -159,3 +159,16 @@ docs/            DA, process, historique des edits, fiches d'inspiration et leur
 
 Pas dans le dépôt : les vidéos sources et les sons (droits), les plans générés (plusieurs Go par lot), les binaires
 Swift compilés, la config du bot et ses secrets.
+
+## Où vivent les fichiers
+
+Rien de highkey ne reste sur le Mac ni dans iCloud une fois publié (choix de Luca, 19/12/2026).
+
+- **Code** : ce dépôt. `~/Movies/highkey-gauchiste/_claude/outils` est un lien vers `outils/`.
+  Binaires Swift : `cd outils && for s in segment perso eyes faces texts; do swiftc -O $s.swift -o $s; done`.
+  LUT : `luts.py` les écrit dans `_claude/luts/`.
+- **Dossier de travail** : `~/Movies/highkey-gauchiste`, local, hors iCloud. Il ne garde que les lots en cours.
+- **État et vidéos finies** : sur hemma, dans `/srv/usb/highkey` (`etat.py` écrit sur le serveur, `highkey-sync`
+  y envoie les HD et les supprime du Mac).
+- **Après publication** : `outils/menage.py --go` supprime du Mac les lots finis ; le serveur supprime les vidéos
+  7 jours après publication.

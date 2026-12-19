@@ -1,0 +1,481 @@
+{
+ "id": "R22",
+ "lot": "lot9",
+ "figure": "Jean-Luc Mélenchon",
+ "sources": {
+  "P": {
+   "fichier": "lot9/sources/R22-melenchon-brut2026-2512.mp4",
+   "fps": 25.0,
+   "url": "https://www.dailymotion.com/video/xbrudym"
+  },
+  "L1": {
+   "fichier": "lot9/sources/R22-melenchon-lyon2022-2512.mp4",
+   "fps": 25.0,
+   "url": "https://www.dailymotion.com/video/x88lwrn"
+  },
+  "L2": {
+   "fichier": "lot9/sources/R22-melenchon-lyon2022-640.mp4",
+   "fps": 25.0,
+   "url": "https://www.dailymotion.com/video/x88lwrn"
+  },
+  "L4": {
+   "fichier": "lot9/sources/R22-melenchon-lyon2022-2228.mp4",
+   "fps": 25.0,
+   "url": "https://www.dailymotion.com/video/x88lwrn"
+  },
+  "L5": {
+   "fichier": "lot9/sources/R22-melenchon-lyon2022-2950.mp4",
+   "fps": 25.0,
+   "url": "https://www.dailymotion.com/video/x88lwrn"
+  }
+ },
+ "voix": {
+  "src": "P",
+  "in": 10.0,
+  "out": 14.07,
+  "a": 0.78,
+  "gain_db": 0
+ },
+ "mots": [
+  [
+   "CEUX",
+   10.06
+  ],
+  [
+   "QUI",
+   10.24
+  ],
+  [
+   "DISENT",
+   10.32
+  ],
+  [
+   "QU'ON",
+   10.52
+  ],
+  [
+   "NE",
+   10.68
+  ],
+  [
+   "PEUT",
+   10.74
+  ],
+  [
+   "PAS",
+   10.84
+  ],
+  [
+   "GAGNER",
+   10.96
+  ],
+  [
+   "AU",
+   11.24
+  ],
+  [
+   "DEUXIÈME",
+   11.46
+  ],
+  [
+   "TOUR",
+   11.78
+  ],
+  [
+   "SE",
+   12.42
+  ],
+  [
+   "FOURRENT",
+   12.64
+  ],
+  [
+   "LE",
+   12.9
+  ],
+  [
+   "DOIGT",
+   12.96
+  ],
+  [
+   "DANS",
+   13.14
+  ],
+  [
+   "L'ŒIL",
+   13.28
+  ],
+  [
+   "JUSQU'À",
+   13.48
+  ],
+  [
+   "L'ÉPAULE",
+   13.78
+  ]
+ ],
+ "lettres": [
+  "L'ÉPAULE"
+ ],
+ "son": {
+  "fichier": "lot9/sons/R22-kalkbrenner-stromae-que-ce-soit-clair_complet.wav",
+  "url": "https://www.youtube.com/watch?v=YQM7DKi11ho",
+  "debut": 47.321,
+  "drop": 5.101
+ },
+ "plans": [
+  {
+   "id": "A1",
+   "type": "figure",
+   "src": "P",
+   "t": "synchro",
+   "fond": "creme",
+   "fin": 2.068,
+   "bandes": 3,
+   "cadre": [
+    40,
+    0,
+    1920,
+    1080
+   ],
+   "pt": [
+    0.42,
+    0.72
+   ],
+   "echelle": [
+    1.0,
+    1.04
+   ],
+   "cx": 830,
+   "textes": [
+    {
+     "mots": [
+      0,
+      3
+     ],
+     "y": 280,
+     "h": 210
+    },
+    {
+     "mots": [
+      3,
+      8
+     ],
+     "y": 520,
+     "h": 190
+    }
+   ],
+   "leve": 330,
+   "pourquoi": ""
+  },
+  {
+   "id": "A2",
+   "type": "photos",
+   "fond": "rouge",
+   "fin": 3.472,
+   "bandes": 3,
+   "photos": [
+    {
+     "src": "P",
+     "t": 11.29,
+     "cadre": [
+      300,
+      0,
+      1560,
+      1080
+     ],
+     "largeur": 940,
+     "centre": [
+      540,
+      1180
+     ],
+     "angle": -2
+    }
+   ],
+   "textes": [
+    {
+     "mots": [
+      8,
+      11
+     ],
+     "y": 300,
+     "h": 210
+    }
+   ],
+   "pourquoi": ""
+  },
+  {
+   "id": "A3",
+   "type": "figure",
+   "src": "P",
+   "t": "synchro",
+   "fond": "noir",
+   "fin": "drop",
+   "bandes": 2,
+   "cadre": [
+    40,
+    0,
+    1920,
+    1080
+   ],
+   "pt": [
+    0.42,
+    0.72
+   ],
+   "echelle": [
+    1.08,
+    1.14
+   ],
+   "cx": 830,
+   "textes": [
+    {
+     "mots": [
+      11,
+      13
+     ],
+     "y": 280,
+     "h": 220
+    },
+    {
+     "mots": [
+      13,
+      15
+     ],
+     "y": 520,
+     "h": 220
+    }
+   ],
+   "leve": 330,
+   "pourquoi": ""
+  },
+  {
+   "id": "B1",
+   "type": "photos",
+   "fond": "rouge",
+   "fin": 6.947,
+   "bandes": 1,
+   "photos": [
+    {
+     "src": "L1",
+     "t": 3.45,
+     "cadre": [
+      430,
+      0,
+      1290,
+      765
+     ],
+     "largeur": 1000,
+     "centre": [
+      540,
+      1000
+     ],
+     "angle": 1.5,
+     "punch": [
+      6.02
+     ],
+     "pousse": 0.04,
+     "focus": [
+      860.0,
+      0
+     ]
+    }
+   ],
+   "textes": [
+    {
+     "mots": [
+      15,
+      17
+     ],
+     "y": 290,
+     "h": 220
+    }
+   ],
+   "pourquoi": ""
+  },
+  {
+   "id": "B2",
+   "type": "photos",
+   "fond": "noir",
+   "fin": 8.794,
+   "bandes": 1,
+   "photos": [
+    {
+     "src": "L1",
+     "t": 8.2,
+     "cadre": [
+      720,
+      130,
+      1434,
+      765
+     ],
+     "largeur": 1000,
+     "centre": [
+      540,
+      1000
+     ],
+     "angle": 1.5,
+     "punch": [
+      7.87
+     ],
+     "pousse": 0.04,
+     "focus": [
+      1077.0,
+      130
+     ]
+    }
+   ],
+   "textes": [
+    {
+     "mots": [
+      17,
+      19
+     ],
+     "y": 290,
+     "h": 220
+    }
+   ],
+   "pourquoi": ""
+  },
+  {
+   "id": "B3",
+   "type": "photos",
+   "fond": "creme",
+   "fin": 10.638,
+   "bandes": 1,
+   "photos": [
+    {
+     "src": "L2",
+     "t": 5.0,
+     "cadre": [
+      530,
+      0,
+      1330,
+      765
+     ],
+     "largeur": 1000,
+     "centre": [
+      540,
+      1000
+     ],
+     "angle": 1.5,
+     "punch": [
+      9.72
+     ],
+     "pousse": 0.04,
+     "focus": [
+      930.0,
+      0
+     ]
+    }
+   ],
+   "pourquoi": ""
+  },
+  {
+   "id": "B4",
+   "type": "photos",
+   "fond": "rouge",
+   "fin": 11.562,
+   "bandes": 1,
+   "photos": [
+    {
+     "src": "L5",
+     "t": 3.6,
+     "cadre": [
+      600,
+      130,
+      1314,
+      765
+     ],
+     "largeur": 1000,
+     "centre": [
+      540,
+      1000
+     ],
+     "angle": 1.5,
+     "punch": [],
+     "pousse": 0.04,
+     "focus": [
+      957.0,
+      130
+     ]
+    }
+   ],
+   "pourquoi": ""
+  },
+  {
+   "id": "B5",
+   "type": "photos",
+   "fond": "noir",
+   "fin": 12.486,
+   "bandes": 1,
+   "photos": [
+    {
+     "src": "L4",
+     "t": 3.9,
+     "cadre": [
+      607,
+      0,
+      1320,
+      765
+     ],
+     "largeur": 1000,
+     "centre": [
+      540,
+      1000
+     ],
+     "angle": 1.5,
+     "punch": [],
+     "pousse": 0.04,
+     "focus": [
+      963.5,
+      0
+     ]
+    }
+   ],
+   "pourquoi": ""
+  },
+  {
+   "id": "B6",
+   "type": "photos",
+   "fond": "creme",
+   "fin": 13.409,
+   "bandes": 1,
+   "photos": [
+    {
+     "src": "L1",
+     "t": 10.5,
+     "cadre": [
+      40,
+      130,
+      754,
+      765
+     ],
+     "largeur": 1000,
+     "centre": [
+      540,
+      1000
+     ],
+     "angle": 1.5,
+     "punch": [],
+     "pousse": 0.04,
+     "focus": [
+      397.0,
+      130
+     ]
+    }
+   ],
+   "pourquoi": ""
+  },
+  {
+   "id": "FIN",
+   "type": "carton",
+   "fond": "rouge",
+   "fin": 15.256,
+   "lignes": [
+    "JEAN-LUC MÉLENCHON",
+    "2027"
+   ],
+   "pourquoi": ""
+  }
+ ]
+}

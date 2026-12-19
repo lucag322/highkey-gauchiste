@@ -4,3 +4,10 @@ node_modules/
 *.mp4
 *.mov
 *.wav
+
+# Swift tools compiled from outils/*.swift (swiftc -O x.swift -o x)
+outils/segment
+outils/perso
+outils/eyes
+outils/faces
+outils/texts
