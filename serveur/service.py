@@ -7,6 +7,7 @@ Runs on the hemma host (container highkey-service, see start.sh), next to the da
 HTTP API, reached only by hemma-app from the cerveau VM (lib/highkey.mjs, page poster.html):
 - GET  /file            the videos to post: edits in statut `hd` whose file is in videos/, oldest slot first;
                         and `jour`, today's slots for the app's dashboard: posted ones, then the next in the queue
+- GET  /lot             for the next lot (hemma-app lib/lot.mjs): how many videos wait, and every edit made
 - GET  /videos/<nom>    the full-quality file (byte ranges for the phone's player)
 - POST /poste {id}      Luca posted it: statut `publiee`, date and heure = now (Paris). The Discord bot's
                         TikTok reading then attaches tiktok_id and the counters, matched on the caption.
@@ -99,6 +100,13 @@ def reponse_file():
     return {"videos": file_attente(etat), "jour": jour(etat, dt.datetime.now(PARIS))}
 
 
+def reponse_lot():
+    etat = lire(DATA / "etat.json", {})
+    champs = ("figure", "style", "son", "statut", "date", "heure", "vues", "maj")
+    return {"attente": len(file_attente(etat)),
+            "edits": [{"id": id_, **{c: e[c] for c in champs if e.get(c) is not None}} for id_, e in etat.items()]}
+
+
 def marquer_postee(id_):
     import etat as etat_py
     if lire(DATA / "etat.json", {}).get(id_, {}).get("statut") != "hd":
@@ -124,6 +132,8 @@ class Api(BaseHTTPRequestHandler):
     def do_GET(self):
         if self.path == "/file":
             return self.json(200, reponse_file())
+        if self.path == "/lot":
+            return self.json(200, reponse_lot())
         m = re.fullmatch(r"/videos/([\w.-]+\.mp4)", self.path)
         if not m or not (VIDEOS / m[1]).is_file():
             return self.json(404, {"error": "introuvable"})
